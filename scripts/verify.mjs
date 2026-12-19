@@ -6,11 +6,15 @@ import path from 'node:path';
 
 const ROOT = path.resolve(new URL('.', import.meta.url).pathname, '..');
 const DATA = path.join(ROOT, 'data.json');
+const PENDING = path.join(ROOT, 'data.pending.json');
 const OWNERS = ['NxEG', 'barqstudio-labs', 'ahmedashour3039', 'Offer24'];
 const TOKEN = process.env.GITHUB_TOKEN || '';
 const noDiscover = process.argv.includes('--no-discover');
 
 const data = JSON.parse(fs.readFileSync(DATA, 'utf8'));
+const pending = fs.existsSync(PENDING)
+  ? JSON.parse(fs.readFileSync(PENDING, 'utf8'))
+  : { generated_at: null, total: 0, items: [] };
 // صفحات مش المفروض تتضاف: الصفحة دي نفسها، وأي رابط متسجل في المرفوضة
 const SELF_REPOS = new Set(['github-map-k9w3m']);
 const rejectedUrls = new Set((data.rejected || []).map(r => (r.url || '').toLowerCase()));
@@ -64,7 +68,10 @@ for (const { it, r } of results) {
 
 // discover new repos
 if (!noDiscover) {
-  const known = new Set(data.items.map(i => (i.repo || '').toLowerCase()).filter(Boolean));
+  const known = new Set([
+    ...data.items.map(i => i.repo || ''),
+    ...(pending.items || []).map(i => i.repo || '')
+  ].map(repo => repo.toLowerCase()).filter(Boolean));
   const headers = { 'User-Agent': 'gh-map', Accept: 'application/vnd.github+json' };
   if (TOKEN) headers.Authorization = `Bearer ${TOKEN}`;
   const discovered = [];
@@ -94,9 +101,11 @@ if (!noDiscover) {
     } catch (e) { console.log(`  discover ${o}: ${e.message}`); }
   }
   if (discovered.length) {
-    data.items.push(...discovered);
-    console.log(`discovered ${discovered.length} new page(s): ${discovered.map(d => d.url).join(', ')}`);
-    changed += discovered.length;
+    pending.items.push(...discovered);
+    pending.generated_at = now;
+    pending.total = pending.items.length;
+    fs.writeFileSync(PENDING, JSON.stringify(pending, null, 1));
+    console.log(`queued ${discovered.length} new page(s) in data.pending.json for review: ${discovered.map(d => d.url).join(', ')}`);
   }
 }
 

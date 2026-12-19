@@ -4,7 +4,7 @@
 
 - الصفحة: https://nxeg.github.io/github-map-k9w3m/
 - البيانات: [`data.json`](data.json) — هو المصدر الوحيد للصفحة.
-- الفحص التلقائي: GitHub Action يومي (`scripts/verify.mjs`) يعيد فحص كل رابط ويضيف أي ريبو جديد.
+- الفحص التلقائي: GitHub Action يومي (`scripts/verify.mjs`) يعيد فحص كل رابط. أي صفحة جديدة تُكتشف تُحفظ في `data.pending.json` للمراجعة، ولا تُضاف تلقائيًا إلى بيانات الصفحة.
 
 ## القاعدة
 
@@ -26,7 +26,7 @@ git add data.json && git commit -m "add: الاسم" && git push
 ## إعادة الفحص يدويًا
 
 ```bash
-node scripts/verify.mjs            # يفحص كل الروابط + يكتشف ريبوهات جديدة
+node scripts/verify.mjs            # يفحص كل الروابط ويضع الصفحات الجديدة في data.pending.json للمراجعة
 node scripts/verify.mjs --no-discover
 ```
 
