@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T10:29:55.387Z",
- "checked_at": "2026-12-19T10:28:16.344Z",
+ "generated_at": "2026-12-19T10:34:43.386Z",
+ "checked_at": "2026-12-19T10:34:43.386Z",
  "groups": [
   {
    "id": "sites",
@@ -75,9 +75,9 @@
   "portfolio": 5,
   "inprogress": 7,
   "archive": 34,
-  "new": 0
+  "new": 2
  },
- "total": 175,
+ "total": 177,
  "rejected_count": 14,
  "items": [
   {
@@ -94,7 +94,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "أصابع — تعلّم الطباعة بالعربية على لوحة المفاتيح",
-   "bytes": 1156
+   "bytes": 1156,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-emtehan-html",
@@ -110,7 +111,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "امتحان — ورقة أسئلة من درسك في دقيقة",
-   "bytes": 835734
+   "bytes": 835734,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-tisaa",
@@ -126,7 +128,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-09",
    "title": "تسعة — سودوكو عربي",
-   "bytes": 2947
+   "bytes": 2947,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-taqsit",
@@ -142,7 +145,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-09",
    "title": "تقسيط — خطة سداد واضحة",
-   "bytes": 3892
+   "bytes": 3892,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-taqwim",
@@ -158,7 +162,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "تقويم — الهجري والميلادي في مكان واحد",
-   "bytes": 9946
+   "bytes": 9946,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-tawqit-html",
@@ -174,7 +179,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "توقيت — خط زمني لليوم جاهز للطبع",
-   "bytes": 869008
+   "bytes": 869008,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-gadwal-html",
@@ -190,7 +196,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "جدول — جدول الحصص المدرسي جاهز للطبع",
-   "bytes": 308002
+   "bytes": 308002,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-jadwal",
@@ -206,7 +213,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "جَدول — افتح ملفات CSV العربية وحوّلها لـJSON بدون إنترنت",
-   "bytes": 4827
+   "bytes": 4827,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-jamiyati",
@@ -222,7 +230,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "جمعيتي — متابعة الجمعية الشهرية",
-   "bytes": 89912
+   "bytes": 89912,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-hafiz",
@@ -238,7 +247,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "حافظ — متابعة الحفظ والمراجعة",
-   "bytes": 9919
+   "bytes": 9919,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-hawwil",
@@ -254,7 +264,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-04",
    "title": "حوّل",
-   "bytes": 1375
+   "bytes": 1375,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-rakkiz",
@@ -270,7 +281,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-09",
    "title": "ركّز - مؤقت التركيز",
-   "bytes": 21552
+   "bytes": 21552,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-rammz",
@@ -286,7 +298,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "رَمْز — صانع رموز QR بالعربية",
-   "bytes": 93605
+   "bytes": 93605,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-zakaty",
@@ -302,7 +315,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-04",
    "title": "زكاتي — حاسبة زكاة المال والذهب بالجنيه المصري",
-   "bytes": 5519
+   "bytes": 5519,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-satar-html",
@@ -318,7 +332,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "سطر — ورقة خط عربي جاهزة للطبع في دقيقة",
-   "bytes": 826667
+   "bytes": 826667,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-sufra",
@@ -334,7 +349,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "سفرة | خطة أكل الأسبوع وقائمة المشتريات",
-   "bytes": 1276
+   "bytes": 1276,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-saghar",
@@ -350,7 +366,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "صغّر — ضغط وتصغير الصور على جهازك",
-   "bytes": 1777
+   "bytes": 1777,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-salahiya",
@@ -366,7 +383,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-04",
    "title": "صلاحية – تنبيه بتواريخ انتهاء الأوراق والوثائق",
-   "bytes": 100346
+   "bytes": 100346,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-sura-html",
@@ -382,7 +400,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "صورة — قص وتصغير الصور بمقاسات جاهزة",
-   "bytes": 335972
+   "bytes": 335972,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-zhimni",
@@ -398,7 +417,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "ضماني — ضمان وصيانة حاجات البيت",
-   "bytes": 81628
+   "bytes": 81628,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-addad",
@@ -414,7 +434,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "عدّاد — عدّادات تنازلية لتواريخك المهمة",
-   "bytes": 74260
+   "bytes": 74260,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-ard-html",
@@ -430,7 +451,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "عرض — من ملاحظاتك لعرض PowerPoint عربي جاهز",
-   "bytes": 774021
+   "bytes": 774021,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-azm",
@@ -446,7 +468,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-04",
    "title": "عزم – متتبع العادات اليومية بدون إنترنت",
-   "bytes": 116514
+   "bytes": 116514,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-azouma-html",
@@ -462,7 +485,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "عزومة — احسب كمية الأكل لعزيمتك قبل ما تنزل السوق",
-   "bytes": 423024
+   "bytes": 423024,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-fatoura-html",
@@ -478,7 +502,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "فاتورة — فاتورة وعرض سعر عربي جاهز للطبع",
-   "bytes": 312539
+   "bytes": 312539,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-qaa-html",
@@ -494,7 +519,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "قاعة — مخطّط جلوس القاعة والمعازيم",
-   "bytes": 328796
+   "bytes": 328796,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-qarea-html",
@@ -510,7 +536,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "قرعة — سحب عادل وكل واحد يقدر يتأكد بنفسه",
-   "bytes": 836963
+   "bytes": 836963,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-qisma",
@@ -526,7 +553,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "قسمة | قسّم الفاتورة بين الأصحاب بدون حساب",
-   "bytes": 1287
+   "bytes": 1287,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-qayd",
@@ -542,7 +570,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-01",
    "title": "قيد — تتبّع المصروفات",
-   "bytes": 2454
+   "bytes": 2454,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-katib",
@@ -558,7 +587,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "كاتِب — انتقل إلى أصابع",
-   "bytes": 2218
+   "bytes": 2218,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-kod-html",
@@ -574,7 +604,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "كود — استوديو أكواد QR وورق الأكواد للطبع",
-   "bytes": 360516
+   "bytes": 360516,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-lawh",
@@ -590,7 +621,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "لَوح — لوحة مهام بسيطة تعمل بدون إنترنت",
-   "bytes": 4555
+   "bytes": 4555,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-mibyan-html",
@@ -606,7 +638,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "مبيان — اعمل رسم بياني بالعربي من جدول ملصوق",
-   "bytes": 634824
+   "bytes": 634824,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-video-downloader",
@@ -622,7 +655,8 @@
    "owner": "NxEG",
    "updated": "2026-12-14",
    "title": "مُحمِّل الفيديو — أي رابط، جودة تختارها",
-   "bytes": 29664
+   "bytes": 29664,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-mozakra-html",
@@ -638,7 +672,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "مذكرة — حوّل ملاحظاتك لورقة A4 نضيفة",
-   "bytes": 419526
+   "bytes": 419526,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-muraje",
@@ -654,7 +689,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "مُراجِع — بطاقات مراجعة بالتكرار المتباعد",
-   "bytes": 1062
+   "bytes": 1062,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-murabba",
@@ -670,7 +706,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "مُربَّع — مولّد رموز QR عربي يعمل بدون إنترنت",
-   "bytes": 5718
+   "bytes": 5718,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-murabbaat",
@@ -686,7 +723,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-11-30",
    "title": "مربّعات - لعبة دمج الأرقام ٢٠٤٨ بالعربي",
-   "bytes": 2539
+   "bytes": 2539,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-mostanad",
@@ -702,7 +740,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "مستند | أدوات PDF على جهازك بدون رفع",
-   "bytes": 1247
+   "bytes": 1247,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-mushadhdhib",
@@ -718,7 +757,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-06",
    "title": "مُشذِّب — تنظيف وتنسيق النص العربي",
-   "bytes": 3739
+   "bytes": 3739,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-miyar",
@@ -734,7 +774,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-11",
    "title": "مِعيار — اعرف الأرخص فعلاً بسعر الوحدة",
-   "bytes": 2468
+   "bytes": 2468,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-mufaqqit",
@@ -750,7 +791,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "مُفقِّط — المبلغ بالحروف جاهز للشيك",
-   "bytes": 128525
+   "bytes": 128525,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-maqas-html",
@@ -766,7 +808,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "مقاس — صغّر صورك ونزّلها ملف واحد",
-   "bytes": 922245
+   "bytes": 922245,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-muqayasa",
@@ -782,7 +825,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-01",
    "title": "مقايسة — حاسبة كميات التشطيب",
-   "bytes": 4601
+   "bytes": 4601,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-malasq-html",
@@ -798,7 +842,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "ملصق — ورق ملصقات لمنتجاتك جاهز للطبع",
-   "bytes": 823965
+   "bytes": 823965,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-nazzif",
@@ -814,7 +859,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
    "title": "نظّف — منظّف النصوص العربية",
-   "bytes": 64687
+   "bytes": 64687,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-naqla-html",
@@ -830,7 +876,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "نقلة — رقّم كراتين النقل واطبع ملصقاتها",
-   "bytes": 301919
+   "bytes": 301919,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-abar",
@@ -846,7 +893,8 @@
    "owner": "offer24",
    "updated": "2025-06-04",
    "title": "abar",
-   "bytes": 1686
+   "bytes": 1686,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-rakkiz",
@@ -862,7 +910,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-11-30",
    "title": "ركّز - مؤقت التركيز",
-   "bytes": 21007
+   "bytes": 21007,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-reels-legacy-",
@@ -878,7 +927,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "ريلز — فييد فيديوهات عمودي",
-   "bytes": 7598
+   "bytes": 7598,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-reels-v48-",
@@ -894,7 +944,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "ريلز — فييد فيديوهات عمودي",
-   "bytes": 9291
+   "bytes": 9291,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-v5-",
@@ -910,7 +961,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "ريلز — فييد فيديوهات عمودي",
-   "bytes": 7366
+   "bytes": 7366,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-reels-v6-",
@@ -926,7 +978,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "ريلز — فييد فيديوهات عمودي",
-   "bytes": 8280
+   "bytes": 8280,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-qanas",
@@ -942,7 +995,8 @@
    "owner": "offer24",
    "updated": "2026-12-02",
    "title": "قناص الجديد، رابط رسمي متحقق منه لكل جديد",
-   "bytes": 97603
+   "bytes": 97603,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-qannas-kotob-",
@@ -958,7 +1012,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "قناص الكتب وال PDF — فهرس كتب وملفات PDF متاحة قانونًا",
-   "bytes": 10422
+   "bytes": 10422,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-01-",
@@ -974,7 +1029,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-01",
-   "bytes": 4210
+   "bytes": 4210,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-02-",
@@ -990,7 +1046,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-02",
-   "bytes": 3959
+   "bytes": 3959,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-03-",
@@ -1006,7 +1063,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-03",
-   "bytes": 3244
+   "bytes": 3244,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-04-",
@@ -1022,7 +1080,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-04",
-   "bytes": 3305
+   "bytes": 3305,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-06-",
@@ -1038,7 +1097,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-06",
-   "bytes": 3385
+   "bytes": 3385,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-07-",
@@ -1054,7 +1114,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-07",
-   "bytes": 3224
+   "bytes": 3224,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-08-",
@@ -1070,7 +1131,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-08",
-   "bytes": 3263
+   "bytes": 3263,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-09-",
@@ -1086,7 +1148,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-09",
-   "bytes": 3352
+   "bytes": 3352,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-10-",
@@ -1102,7 +1165,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-10",
-   "bytes": 3070
+   "bytes": 3070,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-11-",
@@ -1118,7 +1182,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-11",
-   "bytes": 3271
+   "bytes": 3271,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-12-",
@@ -1134,7 +1199,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-12",
-   "bytes": 3433
+   "bytes": 3433,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-13-",
@@ -1150,7 +1216,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-13",
-   "bytes": 3186
+   "bytes": 3186,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-14-",
@@ -1166,7 +1233,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-12-14",
-   "bytes": 2427
+   "bytes": 2427,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-15-",
@@ -1182,7 +1250,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "باكدج مواقع 2026-12-15 — معاينات",
-   "bytes": 2700
+   "bytes": 2700,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-16-",
@@ -1198,7 +1267,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "باكدج مواقع 2026-12-16 — معاينات",
-   "bytes": 2712
+   "bytes": 2712,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-17-",
@@ -1214,7 +1284,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "باكدج مواقع 2026-12-17 — معاينات",
-   "bytes": 2493
+   "bytes": 2493,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-18-",
@@ -1230,7 +1301,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "باكدج مواقع 2026-12-18 — معاينات",
-   "bytes": 2361
+   "bytes": 2361,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-12-19-",
@@ -1246,7 +1318,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "باكدج مواقع 2026-12-19 — معاينات",
-   "bytes": 2063
+   "bytes": 2063,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-11-27-",
@@ -1262,7 +1335,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "عروض مقترحة — 2026-11-27",
-   "bytes": 3063
+   "bytes": 3063,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-11-28-",
@@ -1278,7 +1352,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-11-28 — 16 نشاط",
-   "bytes": 3748
+   "bytes": 3748,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-11-29-",
@@ -1294,7 +1369,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-11-29",
-   "bytes": 4885
+   "bytes": 4885,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-daily-2026-11-30-",
@@ -1310,7 +1386,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "معاينات 2026-11-30",
-   "bytes": 4253
+   "bytes": 4253,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-nazzif",
@@ -1326,7 +1403,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-12-08",
    "title": "نظّف — منظّف النصوص العربية",
-   "bytes": 64265
+   "bytes": 64265,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-bayoni",
@@ -1342,7 +1420,8 @@
    "owner": "offer24",
    "updated": "2025-04-22",
    "title": "bayoni",
-   "bytes": 1712
+   "bytes": 1712,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-g8-",
@@ -1358,7 +1437,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "انتقلت الصفحة إلى OX",
-   "bytes": 655
+   "bytes": 655,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-ppp-html",
@@ -1374,7 +1454,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "PAYSKY - Sample Code to make Transaction using JS function",
-   "bytes": 4051
+   "bytes": 4051,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-ideas-",
@@ -1390,7 +1471,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "أفكار وبوتات شغّالة — لوحة المتابعة",
-   "bytes": 77861
+   "bytes": 77861,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-dalil-",
@@ -1406,7 +1488,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "الدليل الشامل — كل مخرجات الشغل",
-   "bytes": 22277
+   "bytes": 22277,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-masar-index-x7k2q",
@@ -1422,7 +1505,8 @@
    "owner": "NxEG",
    "updated": "2026-12-02",
    "title": "صفحة محمية",
-   "bytes": 2409198
+   "bytes": 2409198,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-index-html",
@@ -1438,7 +1522,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "أوفر أطلس | Offer Atlas",
-   "bytes": 3304
+   "bytes": 3304,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-barqstudio-labs.github.io",
@@ -1454,7 +1539,8 @@
    "owner": "barqstudio-labs",
    "updated": "2026-12-11",
    "title": "برق ستوديو — كل التطبيقات",
-   "bytes": 17415
+   "bytes": 17415,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-work-",
@@ -1470,7 +1556,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "خريطة المتابعة الشاملة — 65 بند",
-   "bytes": 41616
+   "bytes": 41616,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-qannas-books-log-html",
@@ -1485,7 +1572,8 @@
    "repo": "https://github.com/NxEG/qannas-books",
    "owner": "NxEG",
    "updated": "2026-12-16",
-   "title": "سجل التحديثات — قناص الكتب"
+   "title": "سجل التحديثات — قناص الكتب",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-qatretasal-backlinks",
@@ -1501,7 +1589,8 @@
    "owner": "NxEG",
    "updated": "2026-12-17",
    "title": "سجل الباكلينك اليومي — قطرة عسل",
-   "bytes": 52453
+   "bytes": 52453,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-crystal-requests-q8w3m",
@@ -1517,7 +1606,8 @@
    "owner": "NxEG",
    "updated": "2026-12-03",
    "title": "سجل طلبات كريستال",
-   "bytes": 45654
+   "bytes": 45654,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-idx-a8e1a5fb48a1a537-",
@@ -1533,7 +1623,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "محمي",
-   "bytes": 2614
+   "bytes": 2614,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-channels-index",
@@ -1549,7 +1640,8 @@
    "owner": "NxEG",
    "updated": "2026-12-03",
    "title": "فهرس قنوات المحتوى",
-   "bytes": 2324
+   "bytes": 2324,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-db-",
@@ -1565,7 +1657,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "قاعدة الليدز — أحمد عاشور",
-   "bytes": 161972
+   "bytes": 161972,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-all-owners-html",
@@ -1581,7 +1674,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "كل أصحاب الأنشطة — 392 نشاط",
-   "bytes": 102532
+   "bytes": 102532,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-t-",
@@ -1597,7 +1691,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "لوحة متابعة الليدز — أحمد عاشور",
-   "bytes": 630555
+   "bytes": 630555,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-sending-",
@@ -1613,7 +1708,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "متابعة الإرسال — قناص الأفلييت",
-   "bytes": 59457
+   "bytes": 59457,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-prompts-",
@@ -1629,7 +1725,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "مكتبة البرومبتات — أحمد عاشور",
-   "bytes": 37604
+   "bytes": 37604,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-audit",
@@ -1645,7 +1742,8 @@
    "owner": "offer24",
    "updated": "2026-09-10",
    "title": "أوفر أطلس | Offer Atlas",
-   "bytes": 3304
+   "bytes": 3304,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-ox-",
@@ -1661,7 +1759,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "OX — دليل مواقع الجيست بوست | أحمد عاشور",
-   "bytes": 19157
+   "bytes": 19157,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-tafshan",
@@ -1677,7 +1776,8 @@
    "owner": "NxEG",
    "updated": "2026-12-08",
    "title": "أوضة نجّي",
-   "bytes": 772422
+   "bytes": 772422,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-reels-",
@@ -1693,7 +1793,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "ريلز — فييد فيديوهات عمودي",
-   "bytes": 8686
+   "bytes": 8686,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-preview-",
@@ -1709,7 +1810,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "ريلز — فييد فيديوهات عمودي",
-   "bytes": 8040
+   "bytes": 8040,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-tour-",
@@ -1725,7 +1827,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "فيلا — جولة المشاهد",
-   "bytes": 37736
+   "bytes": 37736,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-villa-",
@@ -1741,7 +1844,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "فيلا السكون — جولة داخلية ثلاثية الأبعاد",
-   "bytes": 6394
+   "bytes": 6394,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-seocraft-leads-x7k2q",
@@ -1757,7 +1861,8 @@
    "owner": "NxEG",
    "updated": "2026-12-12",
    "title": "الصفحة غير متاحة",
-   "bytes": 576
+   "bytes": 576,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-hrlight-",
@@ -1773,7 +1878,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "HRlight — نظام HR ERP سحابي متعدد الشركات | عرض المشروع",
-   "bytes": 92942
+   "bytes": 92942,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-portfolio",
@@ -1789,7 +1895,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-11-28",
    "title": "Ahmed Ashour — Digital Designer &amp; Illustrator",
-   "bytes": 13243
+   "bytes": 13243,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-patterns",
@@ -1805,7 +1912,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-11-28",
    "title": "Ahmed Ashour — Surface Pattern Design",
-   "bytes": 10998
+   "bytes": 10998,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-editorial",
@@ -1821,7 +1929,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-11-28",
    "title": "Ahmed Ashour — Editorial Design &amp; Book Covers",
-   "bytes": 10786
+   "bytes": 10786,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-calligraphy",
@@ -1837,7 +1946,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-11-28",
    "title": "Ahmed Ashour — Arabic Calligraphy &amp; Lettering",
-   "bytes": 9372
+   "bytes": 9372,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-brand",
@@ -1853,7 +1963,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-11-28",
    "title": "Ahmed Ashour — Brand Identity &amp; Marks",
-   "bytes": 9048
+   "bytes": 9048,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-seocraft-contact-html",
@@ -1868,7 +1979,8 @@
    "repo": "https://github.com/NxEG/SeoCraft",
    "owner": "NxEG",
    "updated": "2026-05-15",
-   "title": "اتصل بنا | سيو كرافت لخدمات SEO"
+   "title": "اتصل بنا | سيو كرافت لخدمات SEO",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-prayer-times-contact-html",
@@ -1883,7 +1995,8 @@
    "repo": "https://github.com/NxEG/Prayer-times",
    "owner": "NxEG",
    "updated": "2024-11-10",
-   "title": "اتصل بنا | مواقيت الصلاة في السعودية"
+   "title": "اتصل بنا | مواقيت الصلاة في السعودية",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-asafractions-contact-html",
@@ -1898,7 +2011,8 @@
    "repo": "https://github.com/NxEG/asafractions",
    "owner": "NxEG",
    "updated": "2026-12-08",
-   "title": "Contact"
+   "title": "Contact",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-murabbaat-notice-html",
@@ -1913,7 +2027,8 @@
    "repo": "https://github.com/ahmedashour3039/murabbaat",
    "owner": "ahmedashour3039",
    "updated": "2026-11-30",
-   "title": "الإشعارات - مربّعات"
+   "title": "الإشعارات - مربّعات",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-qanas-methodology-html",
@@ -1928,7 +2043,8 @@
    "repo": "https://github.com/Offer24/qanas",
    "owner": "offer24",
    "updated": "2026-12-02",
-   "title": "كيف نفحص الروابط، قناص الجديد"
+   "title": "كيف نفحص الروابط، قناص الجديد",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-qannas-books-methodology-html",
@@ -1943,7 +2059,8 @@
    "repo": "https://github.com/NxEG/qannas-books",
    "owner": "NxEG",
    "updated": "2026-12-16",
-   "title": "المنهجية والحقوق — قناص الكتب"
+   "title": "المنهجية والحقوق — قناص الكتب",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-quality-",
@@ -1959,7 +2076,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "دستور الجودة · نسخة ٥ · المرجع الأساسي لكل الوكلاء",
-   "bytes": 35765
+   "bytes": 35765,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-qanas-privacy-html",
@@ -1974,7 +2092,8 @@
    "repo": "https://github.com/Offer24/qanas",
    "owner": "offer24",
    "updated": "2026-12-02",
-   "title": "الخصوصية، قناص الجديد"
+   "title": "الخصوصية، قناص الجديد",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "barqstudio-labs-nazzif-privacy-html",
@@ -1989,7 +2108,8 @@
    "repo": "https://github.com/barqstudio-labs/nazzif",
    "owner": "barqstudio-labs",
    "updated": "2026-12-08",
-   "title": "الخصوصية - نظّف"
+   "title": "الخصوصية - نظّف",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-nazzif-privacy-html",
@@ -2004,7 +2124,8 @@
    "repo": "https://github.com/ahmedashour3039/nazzif",
    "owner": "ahmedashour3039",
    "updated": "2026-12-08",
-   "title": "الخصوصية - نظّف"
+   "title": "الخصوصية - نظّف",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-asafractions-privacy-html",
@@ -2019,7 +2140,8 @@
    "repo": "https://github.com/NxEG/asafractions",
    "owner": "NxEG",
    "updated": "2026-12-08",
-   "title": "Privacy policy"
+   "title": "Privacy policy",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "ahmedashour3039-tabsmith-privacy",
@@ -2035,7 +2157,8 @@
    "owner": "ahmedashour3039",
    "updated": "2026-11-30",
    "title": "Tabsmith Privacy Policy",
-   "bytes": 1567
+   "bytes": 1567,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-seocraft-about-html",
@@ -2050,7 +2173,8 @@
    "repo": "https://github.com/NxEG/SeoCraft",
    "owner": "NxEG",
    "updated": "2026-05-15",
-   "title": "من نحن | سيو كرافت وكالة SEO للسعودية"
+   "title": "من نحن | سيو كرافت وكالة SEO للسعودية",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-qanas-about-html",
@@ -2065,7 +2189,8 @@
    "repo": "https://github.com/Offer24/qanas",
    "owner": "offer24",
    "updated": "2026-12-02",
-   "title": "عن الموقع، قناص الجديد"
+   "title": "عن الموقع، قناص الجديد",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-prayer-times-about-html",
@@ -2080,7 +2205,8 @@
    "repo": "https://github.com/NxEG/Prayer-times",
    "owner": "NxEG",
    "updated": "2024-11-10",
-   "title": "عن موقع مواقيت الصلاة في السعودية"
+   "title": "عن موقع مواقيت الصلاة في السعودية",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-asafractions-about-html",
@@ -2095,7 +2221,8 @@
    "repo": "https://github.com/NxEG/asafractions",
    "owner": "NxEG",
    "updated": "2026-12-08",
-   "title": "About As A Fraction"
+   "title": "About As A Fraction",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-animals-",
@@ -2111,7 +2238,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "إشارات الحيوان | سجل الأدلة والاختبارات",
-   "bytes": 47639
+   "bytes": 47639,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-animal-signals-signals-html",
@@ -2126,7 +2254,8 @@
    "repo": "https://github.com/NxEG/animal-signals",
    "owner": "NxEG",
    "updated": "2026-12-12",
-   "title": "الإشارات والأصوات ومعانيها — مختبر إشارات الحيوان"
+   "title": "الإشارات والأصوات ومعانيها — مختبر إشارات الحيوان",
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-qatret-",
@@ -2142,7 +2271,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تدقيق أدلة قطرة عسل — ١٩ ديسمبر ٢٠٢٦ (إعادة فحص)",
-   "bytes": 15133
+   "bytes": 15133,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-blda-html",
@@ -2158,7 +2288,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير: Gemini 3.5 Flash",
-   "bytes": 28576
+   "bytes": 28576,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-cyreport-html",
@@ -2174,7 +2305,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير: Gemini 3.5 Flash",
-   "bytes": 52433
+   "bytes": 52433,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-eradah-html",
@@ -2190,7 +2322,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير التحليل الاستراتيجي",
-   "bytes": 23258
+   "bytes": 23258,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-alsalam-html",
@@ -2206,7 +2339,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير التحليل الاستراتيجي",
-   "bytes": 35651
+   "bytes": 35651,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-sedr-html",
@@ -2222,7 +2356,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير التحليل الاستراتيجي",
-   "bytes": 15948
+   "bytes": 15948,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-qatretasal-report-8-html",
@@ -2238,7 +2373,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير التحليل الاستراتيجي",
-   "bytes": 131515
+   "bytes": 131515,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-care-html",
@@ -2254,7 +2390,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير التحليل الاستراتيجي",
-   "bytes": 24988
+   "bytes": 24988,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-fit-html",
@@ -2270,7 +2407,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير التحليل الاستراتيجي",
-   "bytes": 20636
+   "bytes": 20636,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-hive-html",
@@ -2286,7 +2424,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير التحليل الاستراتيجي",
-   "bytes": 26665
+   "bytes": 26665,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-zain-html",
@@ -2302,7 +2441,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير تحليل احترافي",
-   "bytes": 22528
+   "bytes": 22528,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-sh7na20-html",
@@ -2318,7 +2458,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير تحليل احترافي",
-   "bytes": 26014
+   "bytes": 26014,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-qatretasal-html",
@@ -2334,7 +2475,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير تحليل احترافي",
-   "bytes": 29363
+   "bytes": 29363,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-enabat-html",
@@ -2350,7 +2492,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير تحليل احترافي",
-   "bytes": 33648
+   "bytes": 33648,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-izone-html",
@@ -2366,7 +2509,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير تحليل احترافي",
-   "bytes": 21152
+   "bytes": 21152,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-lenssme-html",
@@ -2382,7 +2526,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير تحليل احترافي",
-   "bytes": 23299
+   "bytes": 23299,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-flux-html",
@@ -2398,7 +2543,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير التدقيق الاستراتيجي الشامل - FLUXIA 2025",
-   "bytes": 18154
+   "bytes": 18154,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-qatretasal-2026-12-09-html",
@@ -2414,7 +2560,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير قطرة عسل اليومي — 9 ديسمبر 2026",
-   "bytes": 19858
+   "bytes": 19858,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-blog-qtr-html",
@@ -2430,7 +2577,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "تقرير SEO",
-   "bytes": 22077
+   "bytes": 22077,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-qatretasal-tags-plan-html",
@@ -2446,7 +2594,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "خطة تنفيذ الوسوم والروابط الداخلية — قطرة عسل",
-   "bytes": 35497
+   "bytes": 35497,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-yt-channel-plan-k7q4x",
@@ -2462,7 +2611,8 @@
    "owner": "NxEG",
    "updated": "2026-12-04",
    "title": "خطة قناة ما وراء الضجيج | للمراجعة",
-   "bytes": 41422
+   "bytes": 41422,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-monthly-food-basket",
@@ -2478,7 +2628,8 @@
    "owner": "NxEG",
    "updated": "2026-12-04",
    "title": "سلة أكل شهر كامل بـ ٥٠٠٠ جنيه",
-   "bytes": 1778
+   "bytes": 1778,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-carrefour-basket-d4m7",
@@ -2494,7 +2645,8 @@
    "owner": "NxEG",
    "updated": "2026-12-04",
    "title": "سلة الأكل الشهرية من كارفور مصر – ٥٠٠٠ جنيه",
-   "bytes": 15533
+   "bytes": 15533,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-dropservice-",
@@ -2510,7 +2662,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "قناص الدروب سيرفيس — أفضل الخدمات لإعادة البيع بهامش",
-   "bytes": 210013
+   "bytes": 210013,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-pdf-keywords-",
@@ -2526,7 +2679,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "كلمات البحث حول PDF — تحليل SEMrush",
-   "bytes": 16752
+   "bytes": 16752,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-aliexpress-",
@@ -2542,7 +2696,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "منتجات علي اكسبريس اللي تستاهل — دفعة ٢٠٢٦-١٢-١٩",
-   "bytes": 169774
+   "bytes": 169774,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-prices-",
@@ -2558,7 +2713,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "أرخص | عروض أسعار من المتاجر",
-   "bytes": 302877
+   "bytes": 302877,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-offer-atlas-html",
@@ -2574,7 +2730,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "أوفر أطلس | Offer Atlas — سيو وتنمية مواقع وتسويق إلكتروني",
-   "bytes": 7277
+   "bytes": 7277,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-khasmati-",
@@ -2590,7 +2747,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "خصوماتي — كل أكواد الخصم بمصدرها وتاريخ رصدها",
-   "bytes": 33793
+   "bytes": 33793,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-jobs-daily",
@@ -2606,7 +2764,8 @@
    "owner": "NxEG",
    "updated": "2026-12-12",
    "title": "رادار الوظائف — تقرير يومي للوظائف والفريلانس",
-   "bytes": 31599
+   "bytes": 31599,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-seocraft",
@@ -2622,7 +2781,8 @@
    "owner": "NxEG",
    "updated": "2026-05-15",
    "title": "سيو كرافت SeoCraft | خدمات SEO والتسويق الإلكتروني",
-   "bytes": 32280
+   "bytes": 32280,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-qarenly",
@@ -2638,7 +2798,8 @@
    "owner": "NxEG",
    "updated": "2026-12-12",
    "title": "قارنلي — أسعار الموبايلات من نون وجوميا وأمازون مصر",
-   "bytes": 43080
+   "bytes": 43080,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-qannas-aljadeed",
@@ -2654,7 +2815,8 @@
    "owner": "NxEG",
    "updated": "2026-12-03",
    "title": "قناص الجديد — كل جديد يستحق الذكر، يومياً",
-   "bytes": 240713
+   "bytes": 240713,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-qannas-dropservice",
@@ -2670,7 +2832,8 @@
    "owner": "NxEG",
    "updated": "2026-12-16",
    "title": "قناص الدروب سيرفيس — رادار فرص الخدمات المصغرة على فيفرر وخمسات",
-   "bytes": 148525
+   "bytes": 148525,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-qannas-books",
@@ -2686,7 +2849,8 @@
    "owner": "NxEG",
    "updated": "2026-12-16",
    "title": "قناص الكتب وال PDF — فهرس يومي للكتب المتاحة قانونياً",
-   "bytes": 49759
+   "bytes": 49759,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-qanas-jobs",
@@ -2702,7 +2866,8 @@
    "owner": "offer24",
    "updated": "2026-12-12",
    "title": "قناص الوظائف — وظائف السعودية والإمارات ومصر والخليج بروابط رسمية",
-   "bytes": 55983
+   "bytes": 55983,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-gulfbase-",
@@ -2718,7 +2883,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "قواعد الخليج | قواعد بيانات الشركات والأنشطة في السعودية والخليج — عينة مجانية",
-   "bytes": 57288
+   "bytes": 57288,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-ketabpdf-",
@@ -2734,7 +2900,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "كتاب PDF: مكتبة كتب وأدوات PDF ونماذج وعقود بالعربية",
-   "bytes": 16802
+   "bytes": 16802,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-products-",
@@ -2750,7 +2917,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "كل منتجاتي الرقمية في صفحة واحدة",
-   "bytes": 42801
+   "bytes": 42801,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-kanz-express",
@@ -2766,7 +2934,8 @@
    "owner": "NxEG",
    "updated": "2026-12-16",
    "title": "كنز إكسبريس — اقتناصات علي إكسبريس اليومية",
-   "bytes": 9303
+   "bytes": 9303,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-yes999-coupons",
@@ -2782,7 +2951,8 @@
    "owner": "NxEG",
    "updated": "2026-12-11",
    "title": "كود خصم YES999 لنون ونمشي | السعودية والإمارات",
-   "bytes": 31275
+   "bytes": 31275,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-animal-signals",
@@ -2798,7 +2968,8 @@
    "owner": "NxEG",
    "updated": "2026-12-12",
    "title": "مختبر إشارات الحيوان — متتبع بحثي",
-   "bytes": 165251
+   "bytes": 165251,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "offer24-mahna",
@@ -2814,7 +2985,8 @@
    "owner": "offer24",
    "updated": "2026-12-12",
    "title": "مهنة — وظائف مصر وطلبات الفري لانس اليوم",
-   "bytes": 130904
+   "bytes": 130904,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-prayer-times",
@@ -2830,7 +3002,8 @@
    "owner": "NxEG",
    "updated": "2024-11-10",
    "title": "مواقيت الصلاة اليوم في السعودية - أذان جميع المدن",
-   "bytes": 23486
+   "bytes": 23486,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "audit-sheam-flower-",
@@ -2846,7 +3019,8 @@
    "owner": "Offer24",
    "updated": "2026-09-10",
    "title": "ورد الشيم | Sheam Flower — محل ورد وهدايا أبها",
-   "bytes": 14756
+   "bytes": 14756,
+   "checked_at": "2026-12-19T10:34:43.386Z"
   },
   {
    "id": "nxeg-asafractions",
@@ -2862,7 +3036,38 @@
    "owner": "NxEG",
    "updated": "2026-12-08",
    "title": "As A Fraction — decimal to fraction converter with the working shown",
-   "bytes": 12125
+   "bytes": 12125,
+   "checked_at": "2026-12-19T10:34:43.386Z"
+  },
+  {
+   "id": "nxeg-github-map-k9w3m",
+   "ar": "github-map-k9w3m",
+   "en": "github-map-k9w3m",
+   "group": "new",
+   "desc": "GitHub links map — mind map + table for every page and project",
+   "status": "live",
+   "http": 200,
+   "url": "https://nxeg.github.io/github-map-k9w3m/",
+   "repo": "https://github.com/NxEG/github-map-k9w3m",
+   "owner": "NxEG",
+   "updated": "2026-12-19",
+   "checked_at": "2026-12-19T10:34:43.386Z",
+   "discovered": true
+  },
+  {
+   "id": "offer24-offers",
+   "ar": "offers",
+   "en": "offers",
+   "group": "new",
+   "desc": "ريبو جديد — محتاج تصنيف ووصف عربي.",
+   "status": "live",
+   "http": 200,
+   "url": "https://offer24.github.io/offers/",
+   "repo": "https://github.com/Offer24/offers",
+   "owner": "Offer24",
+   "updated": "2026-05-15",
+   "checked_at": "2026-12-19T10:34:43.386Z",
+   "discovered": true
   }
  ],
  "rejected": [
