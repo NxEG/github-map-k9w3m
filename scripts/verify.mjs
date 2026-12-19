@@ -11,6 +11,9 @@ const TOKEN = process.env.GITHUB_TOKEN || '';
 const noDiscover = process.argv.includes('--no-discover');
 
 const data = JSON.parse(fs.readFileSync(DATA, 'utf8'));
+// صفحات مش المفروض تتضاف: الصفحة دي نفسها، وأي رابط متسجل في المرفوضة
+const SELF_REPOS = new Set(['github-map-k9w3m']);
+const rejectedUrls = new Set((data.rejected || []).map(r => (r.url || '').toLowerCase()));
 
 async function probe(url) {
   try {
@@ -72,9 +75,11 @@ if (!noDiscover) {
       const repos = await r.json();
       for (const rp of repos) {
         const repoUrl = rp.html_url;
+        if (SELF_REPOS.has(rp.name)) continue;
         if (known.has(repoUrl.toLowerCase())) continue;
         const isUserSite = rp.name.toLowerCase() === `${o}.github.io`.toLowerCase();
         const pageUrl = isUserSite ? `https://${o.toLowerCase()}.github.io/` : `https://${o.toLowerCase()}.github.io/${rp.name}/`;
+        if (rejectedUrls.has(pageUrl.toLowerCase())) continue;
         const pr = await probe(pageUrl);
         if (pr.http !== 200) continue;
         known.add(repoUrl.toLowerCase());
