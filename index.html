@@ -167,6 +167,9 @@
   .rej-note{background:var(--surface); border:1px solid var(--line); border-inline-start:4px solid var(--bad);
     border-radius:var(--radius); padding:14px 16px; margin-bottom:14px; font-size:.85rem; color:var(--muted)}
   .rej-note b{color:var(--text)}
+  .path.full{white-space:normal; word-break:break-all; max-width:44ch; direction:ltr; text-align:left}
+  .legend{display:flex; gap:14px; flex-wrap:wrap; align-items:center; font-size:.76rem; color:var(--muted); margin-top:18px; padding-top:14px; border-top:1px solid var(--line)}
+  .legend span{display:inline-flex; align-items:center; gap:6px}
   .code{font-family:ui-monospace,monospace; font-size:.75rem; background:var(--surface-2); border:1px solid var(--line);
     padding:1px 7px; border-radius:6px}
 
@@ -254,6 +257,14 @@
         <div class="sub2" id="mmGroups">0 مجموعة</div>
       </div>
       <div class="branches" id="branches"></div>
+    </div>
+    <div class="legend">
+      <span><i class="st st-live"></i> شغّال</span>
+      <span><i class="st st-protected"></i> محمي بكلمة سر</span>
+      <span><i class="st st-archive"></i> أرشيف</span>
+      <span><i class="st st-redirect"></i> صفحة تحويل</span>
+      <span><i class="st st-placeholder"></i> محتوى مؤقت</span>
+      <span style="margin-inline-start:auto">اضغط على أي مجموعة عشان تفتح روابطها</span>
     </div>
   </section>
 
@@ -453,7 +464,7 @@
       var td3=el('td','desc-cell', it.desc||'—');
       var td4=el('td'); var sb=el('span','status'); sb.appendChild(el('span','st st-'+it.status)); sb.appendChild(document.createTextNode((STATUS[it.status]||['—'])[0])); td4.appendChild(sb);
       var td5=el('td','date', it.updated||'—');
-      var td6=el('td'); var p=el('span','path', host(it.url)); td6.appendChild(p);
+      var td6=el('td'); var p=el('span','path', host(it.url)); p.title=it.url; td6.appendChild(p);
       var td7=el('td'); var acts=el('div','row-actions');
       var open=el('a','mini','↗'); open.href=it.url; open.target='_blank'; open.rel='noopener'; open.title='افتح'; open.setAttribute('aria-label','افتح '+it.ar);
       var copy=el('button','mini','⧉'); copy.type='button'; copy.title='انسخ الرابط'; copy.setAttribute('aria-label','انسخ رابط '+it.ar);
@@ -477,7 +488,7 @@
     DATA.rejected.forEach(function(r){
       var tr=el('tr');
       tr.appendChild(el('td','name-cell', r.name_ar||'—'));
-      var td2=el('td'); var p=el('span','path', r.url); td2.appendChild(p); tr.appendChild(td2);
+      var td2=el('td'); var p=el('span','path full', r.url); td2.appendChild(p); tr.appendChild(td2);
       var td3=el('td'); td3.appendChild(el('span','code', String(r.http))); tr.appendChild(td3);
       tr.appendChild(el('td','desc-cell', r.reason||''));
       var td5=el('td');
