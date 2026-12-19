@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خريطة روابط جيت هب — أحمد عاشور</title>
+<meta name="description" content="خريطة ذهنية وجدول لكل صفحات ومشاريع جيت هب، مقسّمة مجموعات مع بحث وفلتر وترتيب.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230e7c66'/%3E%3Cpath d='M50 22v26m0 0-18 14m18-14 18 14' stroke='%23fff' stroke-width='7' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='50' cy='20' r='7' fill='%23fff'/%3E%3Ccircle cx='30' cy='66' r='7' fill='%23fff'/%3E%3Ccircle cx='70' cy='66' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f6f7f9; --surface:#ffffff; --surface-2:#f0f2f5; --text:#12181f; --muted:#5c6875;
+    --line:#e2e6ec; --line-strong:#cdd4dd; --accent:#0e7c66; --accent-soft:#e6f4f0;
+    --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px -12px rgba(16,24,40,.18);
+    --radius:14px; --radius-sm:10px;
+    --g-sites:#0e7c66; --g-apps:#2563eb; --g-indexes:#7c3aed; --g-reports:#b45309;
+    --g-reference:#475569; --g-portfolio:#db2777; --g-inprogress:#ea580c; --g-archive:#64748b; --g-new:#0891b2;
+    --ok:#0e7c66; --warn:#b45309; --bad:#dc2626; --info:#2563eb;
+  }
+  [data-theme="dark"]{
+    --bg:#0b1015; --surface:#121a21; --surface-2:#18222b; --text:#e8edf2; --muted:#9aa7b4;
+    --line:#23303b; --line-strong:#33424f; --accent:#3ec6a8; --accent-soft:#12312b;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 30px -16px rgba(0,0,0,.7);
+    --g-sites:#3ec6a8; --g-apps:#7aa7ff; --g-indexes:#b79bff; --g-reports:#f0b45f;
+    --g-reference:#9fb0c2; --g-portfolio:#f57ab5; --g-inprogress:#ff9a5c; --g-archive:#94a3b8; --g-new:#4dd0e1;
+    --ok:#3ec6a8; --warn:#f0b45f; --bad:#ff7b72; --info:#7aa7ff;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;
+    font-size:15px; line-height:1.65;
+  }
+  a{color:inherit}
+  button{font:inherit;color:inherit}
+  .wrap{width:min(1180px,100% - 32px); margin-inline:auto}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:6px}
+
+  /* header */
+  header.top{position:sticky; top:0; z-index:40; background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .head-row{display:flex; align-items:center; gap:14px; padding:14px 0 10px; flex-wrap:wrap}
+  .brand{display:flex; align-items:center; gap:11px; min-width:0}
+  .logo{width:40px;height:40px;border-radius:12px;background:var(--accent);display:grid;place-items:center;flex:none}
+  .logo svg{width:22px;height:22px}
+  h1{font-size:1.06rem; margin:0; font-weight:700; letter-spacing:-.2px; white-space:nowrap}
+  .sub{font-size:.78rem; color:var(--muted); margin:0}
+  .head-actions{margin-inline-start:auto; display:flex; gap:8px; align-items:center}
+  .btn{display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border-radius:999px;
+    border:1px solid var(--line-strong); background:var(--surface); cursor:pointer; font-size:.82rem; font-weight:600;
+    transition:background .15s,border-color .15s,transform .1s}
+  .btn:hover{background:var(--surface-2); border-color:var(--accent)}
+  .btn:active{transform:translateY(1px)}
+  .btn.icon{padding:7px 9px}
+
+  .stats{display:flex; gap:18px; flex-wrap:wrap; padding-bottom:10px; font-size:.78rem; color:var(--muted)}
+  .stats b{color:var(--text); font-variant-numeric:tabular-nums}
+
+  .tabs{display:flex; gap:4px; padding-bottom:0; overflow-x:auto; scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{appearance:none; border:0; background:transparent; padding:10px 14px; border-radius:10px 10px 0 0;
+    cursor:pointer; font-weight:600; font-size:.9rem; color:var(--muted); border-bottom:2px solid transparent;
+    white-space:nowrap; display:inline-flex; gap:7px; align-items:center}
+  .tab:hover{color:var(--text); background:var(--surface-2)}
+  .tab[aria-selected="true"]{color:var(--text); border-bottom-color:var(--accent); background:transparent}
+  .tab .pill{background:var(--surface-2); border:1px solid var(--line); border-radius:999px; padding:0 7px; font-size:.72rem; color:var(--muted)}
+
+  .toolbar{display:flex; gap:10px; align-items:center; padding:10px 0 12px; flex-wrap:wrap}
+  .search{position:relative; flex:1 1 260px; min-width:200px}
+  .search input{width:100%; padding:10px 38px 10px 12px; border-radius:999px; border:1px solid var(--line-strong);
+    background:var(--surface); color:var(--text); font-size:.9rem}
+  .search input::placeholder{color:var(--muted)}
+  .search .ic{position:absolute; inset-inline-end:13px; top:50%; transform:translateY(-50%); color:var(--muted); pointer-events:none}
+  .search kbd{position:absolute; inset-inline-start:10px; top:50%; transform:translateY(-50%); font-size:.7rem;
+    color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:1px 6px; background:var(--surface-2)}
+  .select{padding:9px 12px; border-radius:999px; border:1px solid var(--line-strong); background:var(--surface);
+    color:var(--text); font-size:.85rem; cursor:pointer}
+  .chips{display:flex; gap:7px; overflow-x:auto; padding:0 0 12px; scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none; display:inline-flex; align-items:center; gap:6px; padding:6px 11px; border-radius:999px;
+    border:1px solid var(--line-strong); background:var(--surface); cursor:pointer; font-size:.8rem; font-weight:600; color:var(--muted)}
+  .chip:hover{border-color:var(--accent); color:var(--text)}
+  .chip[aria-pressed="true"]{background:var(--text); color:var(--bg); border-color:var(--text)}
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:var(--c,var(--accent))}
+  .chip .n{font-variant-numeric:tabular-nums; opacity:.75}
+
+  main{padding:22px 0 60px; min-height:50vh}
+  .panel[hidden]{display:none}
+
+  /* mind map */
+  .mm{display:grid; grid-template-columns:220px 1fr; gap:0; align-items:start}
+  .mm-root{position:sticky; top:210px; background:linear-gradient(160deg,var(--accent),#0a5f4f); color:#fff;
+    border-radius:18px; padding:18px; box-shadow:var(--shadow); text-align:center}
+  .mm-root .big{font-size:2rem; font-weight:700; line-height:1; font-variant-numeric:tabular-nums}
+  .mm-root .lbl{font-size:.8rem; opacity:.9; margin-top:6px}
+  .mm-root .sub2{font-size:.72rem; opacity:.75; margin-top:10px; border-top:1px solid rgba(255,255,255,.25); padding-top:10px}
+  .branches{position:relative; padding-inline-start:34px; display:flex; flex-direction:column; gap:12px}
+  .branches::before{content:""; position:absolute; inset-inline-start:14px; top:34px; bottom:34px; width:2px; background:var(--line-strong)}
+  .branch{position:relative; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); overflow:hidden; border-inline-start:4px solid var(--c)}
+  .branch::before{content:""; position:absolute; inset-inline-start:-20px; top:26px; width:20px; height:2px; background:var(--line-strong)}
+  .branch-head{width:100%; display:flex; align-items:center; gap:11px; padding:13px 15px; background:none; border:0;
+    cursor:pointer; text-align:start}
+  .branch-head:hover{background:var(--surface-2)}
+  .branch-ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,transparent); font-size:1rem; flex:none}
+  .branch-name{font-weight:700; font-size:.98rem}
+  .branch-en{font-size:.72rem; color:var(--muted); font-weight:500; display:block}
+  .branch-count{margin-inline-start:auto; font-variant-numeric:tabular-nums; font-size:.8rem; color:var(--muted);
+    background:var(--surface-2); border:1px solid var(--line); padding:1px 9px; border-radius:999px}
+  .chev{transition:transform .18s; color:var(--muted); font-size:.8rem}
+  .branch[data-open="true"] .chev{transform:rotate(180deg)}
+  .branch-body{padding:0 15px 15px}
+  .branch-desc{font-size:.78rem; color:var(--muted); margin:-4px 0 12px}
+  .leaves{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:9px}
+  .leaf{display:block; text-decoration:none; padding:10px 12px; border:1px solid var(--line); border-radius:var(--radius-sm);
+    background:var(--surface-2); transition:border-color .15s,transform .1s,background .15s; position:relative}
+  .leaf:hover{border-color:var(--c); background:var(--surface); transform:translateY(-1px)}
+  .leaf-top{display:flex; align-items:center; gap:7px}
+  .leaf-name{font-weight:600; font-size:.88rem; line-height:1.35}
+  .leaf-desc{font-size:.74rem; color:var(--muted); margin-top:3px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+  .leaf-host{font-size:.68rem; color:var(--muted); margin-top:6px; direction:ltr; text-align:left; opacity:.8;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .st{width:7px;height:7px;border-radius:50%;flex:none}
+  .st-live{background:var(--ok)} .st-protected{background:var(--info)} .st-archive{background:var(--g-archive)}
+  .st-redirect{background:var(--warn)} .st-placeholder{background:var(--bad)}
+  .st-broken{background:var(--bad); box-shadow:0 0 0 3px color-mix(in srgb,var(--bad) 25%,transparent)}
+
+  /* table */
+  .table-tools{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:12px; font-size:.8rem; color:var(--muted)}
+  .tbl-wrap{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow)}
+  table{width:100%; border-collapse:collapse; font-size:.86rem}
+  thead th{position:sticky; top:0; background:var(--surface); text-align:start; padding:11px 12px; font-size:.76rem;
+    color:var(--muted); font-weight:600; border-bottom:1px solid var(--line); white-space:nowrap; z-index:2}
+  thead th button{background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit;display:inline-flex;gap:5px;align-items:center}
+  thead th button:hover{color:var(--text)}
+  thead th[aria-sort] button{color:var(--text)}
+  thead th[aria-sort="ascending"] .arrow::after{content:"▲"; font-size:.6rem}
+  thead th[aria-sort="descending"] .arrow::after{content:"▼"; font-size:.6rem}
+  thead th:not([aria-sort]) .arrow::after{content:"↕"; font-size:.65rem; opacity:.35}
+  tbody td{padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:var(--surface-2)}
+  .name-cell a{font-weight:600; text-decoration:none; display:inline-flex; align-items:center; gap:6px}
+  .name-cell a:hover{color:var(--accent); text-decoration:underline}
+  .en-name{display:block; font-size:.72rem; color:var(--muted); font-weight:400; direction:ltr; text-align:right}
+  .desc-cell{color:var(--muted); font-size:.8rem; max-width:38ch}
+  .g-badge{display:inline-flex; align-items:center; gap:5px; font-size:.74rem; font-weight:600; padding:2px 9px;
+    border-radius:999px; background:color-mix(in srgb,var(--c) 13%,transparent); color:var(--c); white-space:nowrap}
+  .status{display:inline-flex; align-items:center; gap:5px; font-size:.74rem; white-space:nowrap}
+  .path{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.72rem; direction:ltr; text-align:left;
+    color:var(--muted); display:block; max-width:30ch; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .date{font-variant-numeric:tabular-nums; font-size:.78rem; color:var(--muted); white-space:nowrap}
+  .row-actions{display:flex; gap:5px}
+  .mini{width:28px;height:28px;display:grid;place-items:center;border-radius:8px;border:1px solid var(--line);
+    background:var(--surface); cursor:pointer; color:var(--muted)}
+  .mini:hover{border-color:var(--accent); color:var(--accent)}
+  .empty{padding:40px 20px; text-align:center; color:var(--muted)}
+  .toast{position:fixed; inset-inline:0; bottom:24px; margin:auto; width:max-content; background:var(--text);
+    color:var(--bg); padding:9px 18px; border-radius:999px; font-size:.82rem; opacity:0; pointer-events:none;
+    transition:opacity .2s, transform .2s; transform:translateY(8px); z-index:60}
+  .toast.on{opacity:1; transform:none}
+
+  /* rejected */
+  .rej-note{background:var(--surface); border:1px solid var(--line); border-inline-start:4px solid var(--bad);
+    border-radius:var(--radius); padding:14px 16px; margin-bottom:14px; font-size:.85rem; color:var(--muted)}
+  .rej-note b{color:var(--text)}
+  .code{font-family:ui-monospace,monospace; font-size:.75rem; background:var(--surface-2); border:1px solid var(--line);
+    padding:1px 7px; border-radius:6px}
+
+  footer{border-top:1px solid var(--line); padding:20px 0 40px; font-size:.78rem; color:var(--muted)}
+  footer .wrap{display:flex; gap:14px; flex-wrap:wrap; align-items:center}
+  footer code{background:var(--surface-2); border:1px solid var(--line); border-radius:6px; padding:1px 6px; direction:ltr; display:inline-block}
+
+  @media (max-width:860px){
+    .mm{grid-template-columns:1fr}
+    .mm-root{position:static; margin-bottom:16px; display:flex; gap:14px; align-items:center; text-align:start}
+    .mm-root .big{font-size:1.5rem}
+    .mm-root .sub2{margin-top:0; border-top:0; padding-top:0; margin-inline-start:auto}
+    .branches{padding-inline-start:0}
+    .branches::before,.branch::before{display:none}
+  }
+  @media (max-width:760px){
+    body{font-size:14.5px}
+    .wrap{width:calc(100% - 24px)}
+    table.responsive thead{display:none}
+    table.responsive tbody tr{display:block; border-bottom:1px solid var(--line); padding:12px 14px}
+    table.responsive tbody td{display:block; border:0; padding:2px 0}
+    .desc-cell{max-width:none}
+    .path{max-width:100%}
+    .row-actions{margin-top:8px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important; animation:none!important}}
+  @media print{header.top{position:static} .toolbar,.row-actions,.tabs{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="head-row">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+            <path d="M12 5v5m0 0-6 5m6-5 6 5"/><circle cx="12" cy="4" r="2"/><circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/>
+          </svg>
+        </span>
+        <div>
+          <h1>خريطة روابط جيت هب</h1>
+          <p class="sub">كل صفحات ومشاريع جيت هب في مكان واحد — خريطة ذهنية وجدول</p>
+        </div>
+      </div>
+      <div class="head-actions">
+        <button class="btn icon" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الفاتح / الداكن">🌙</button>
+        <a class="btn" href="https://github.com/NxEG" target="_blank" rel="noopener">حساب جيت هب ↗</a>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <nav class="tabs" role="tablist" aria-label="طريقة العرض">
+      <button class="tab" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="true" data-tab="map">🧠 الخريطة الذهنية</button>
+      <button class="tab" role="tab" id="tab-table" aria-controls="panel-table" aria-selected="false" data-tab="table">📋 الجدول <span class="pill" id="pillTable">0</span></button>
+      <button class="tab" role="tab" id="tab-rej" aria-controls="panel-rej" aria-selected="false" data-tab="rej">⛔ روابط مرفوضة <span class="pill" id="pillRej">0</span></button>
+    </nav>
+    <div class="toolbar" id="toolbar">
+      <div class="search">
+        <input id="q" type="search" placeholder="ابحث بالاسم أو الوصف أو الرابط…" aria-label="بحث" autocomplete="off">
+        <span class="ic" aria-hidden="true">⌕</span>
+        <kbd>/</kbd>
+      </div>
+      <select class="select" id="statusFilter" aria-label="فلتر الحالة">
+        <option value="">كل الحالات</option>
+        <option value="live">شغّال</option>
+        <option value="protected">محمي</option>
+        <option value="placeholder">مؤقت</option>
+        <option value="redirect">تحويل</option>
+        <option value="archive">أرشيف</option>
+        <option value="broken">متوقف</option>
+      </select>
+      <button class="btn" id="expandBtn" type="button">توسيع الكل</button>
+      <span id="count" class="sub"></span>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" id="panel-map" role="tabpanel" aria-labelledby="tab-map">
+    <div class="mm">
+      <div class="mm-root">
+        <div class="big" id="mmTotal">0</div>
+        <div class="lbl">رابط على جيت هب</div>
+        <div class="sub2" id="mmGroups">0 مجموعة</div>
+      </div>
+      <div class="branches" id="branches"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-table" role="tabpanel" aria-labelledby="tab-table" hidden>
+    <div class="table-tools">
+      <span id="tableCount"></span>
+      <span style="margin-inline-start:auto">اضغط على عنوان العمود للترتيب</span>
+    </div>
+    <div class="tbl-wrap">
+      <table class="responsive" id="tbl">
+        <thead>
+          <tr>
+            <th scope="col" data-sort="ar" aria-sort="ascending"><button type="button">الاسم <span class="arrow"></span></button></th>
+            <th scope="col" data-sort="group"><button type="button">المجموعة <span class="arrow"></span></button></th>
+            <th scope="col" data-sort="desc"><button type="button">الوصف <span class="arrow"></span></button></th>
+            <th scope="col" data-sort="status"><button type="button">الحالة <span class="arrow"></span></button></th>
+            <th scope="col" data-sort="updated"><button type="button">آخر تحديث <span class="arrow"></span></button></th>
+            <th scope="col" data-sort="url"><button type="button">الرابط <span class="arrow"></span></button></th>
+            <th scope="col"><span>إجراءات</span></th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+      <div class="empty" id="tblEmpty" hidden>مفيش نتائج مطابقة للبحث أو الفلتر.</div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-rej" role="tabpanel" aria-labelledby="tab-rej" hidden>
+    <div class="rej-note">
+      <b>الروابط دي اتفحصت واترفضت.</b> كل رابط هنا رجّع كود غير ٢٠٠ أو صفحة فاضية/404 داخلية، فما اتحطش في الخريطة.
+      السبب مكتوب لكل واحد، والريبو موجود لو عايز تراجعه.
+    </div>
+    <div class="tbl-wrap">
+      <table class="responsive">
+        <thead>
+          <tr><th>الاسم</th><th>الرابط</th><th>الكود</th><th>السبب</th><th>الريبو</th></tr>
+        </thead>
+        <tbody id="rejBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span id="footChecked">آخر فحص: —</span>
+    <span>·</span>
+    <span>بيتحدّث تلقائيًا كل يوم عبر GitHub Actions</span>
+    <span style="margin-inline-start:auto">لإضافة رابط جديد: <code>node scripts/add.mjs --url … --group sites</code></span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var DATA = null, state = { tab:'map', q:'', group:'', status:'', sort:'ar', dir:1, open:{} };
+
+  var $ = function(s,r){ return (r||document).querySelector(s); };
+  var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+  var STATUS = {
+    live:['شغّال','st-live'],
+    protected:['محمي بكلمة سر','st-protected'],
+    placeholder:['محتوى مؤقت','st-placeholder'],
+    redirect:['صفحة تحويل','st-redirect'],
+    archive:['أرشيف','st-archive'],
+    broken:['متوقف','st-broken'],
+    new:['جديد — محتاج تصنيف','st-live']
+  };
+
+  function el(tag, cls, txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+  function groupById(id){ return DATA.groups.filter(function(g){return g.id===id;})[0] || {ar:id,en:id,icon:'',id:id}; }
+  function host(u){ try{ return new URL(u).host + new URL(u).pathname; }catch(e){ return u; } }
+
+  function toast(msg){
+    var t=$('#toast'); t.textContent=msg; t.classList.add('on');
+    clearTimeout(t._h); t._h=setTimeout(function(){ t.classList.remove('on'); },1600);
+  }
+
+  function filtered(){
+    var q = state.q.trim().toLowerCase();
+    return DATA.items.filter(function(it){
+      if(state.group && it.group!==state.group) return false;
+      if(state.status && it.status!==state.status) return false;
+      if(!q) return true;
+      return (it.ar+' '+it.en+' '+it.desc+' '+it.url+' '+(it.repo||'')+' '+groupById(it.group).ar).toLowerCase().indexOf(q)>-1;
+    });
+  }
+
+  function renderStats(){
+    var s=$('#stats'); s.textContent='';
+    var live=DATA.items.filter(function(i){return i.status==='live';}).length;
+    var prot=DATA.items.filter(function(i){return i.status==='protected';}).length;
+    var arch=DATA.items.filter(function(i){return i.status==='archive';}).length;
+    [['إجمالي الروابط',DATA.total],['شغّال',live],['محمي',prot],['أرشيف',arch],['مرفوض',DATA.rejected_count],['المجموعات',DATA.groups.length]]
+      .forEach(function(p){ var d=el('span'); d.appendChild(document.createTextNode(p[0]+' ')); var b=el('b',null,String(p[1])); d.appendChild(b); s.appendChild(d); });
+    $('#mmTotal').textContent = DATA.total;
+    $('#mmGroups').textContent = DATA.groups.length + ' مجموعات';
+    $('#pillTable').textContent = DATA.total;
+    $('#pillRej').textContent = DATA.rejected_count;
+    $('#footChecked').textContent = 'آخر فحص للروابط: ' + (DATA.checked_at||'').slice(0,10) + ' · تم توليد البيانات: ' + (DATA.generated_at||'').slice(0,10);
+  }
+
+  function renderChips(){
+    var c=$('#chips'); c.textContent='';
+    var all=el('button','chip','الكل '+DATA.total); all.type='button';
+    all.setAttribute('aria-pressed', state.group==='' ? 'true':'false');
+    all.onclick=function(){ state.group=''; renderChips(); renderAll(); };
+    c.appendChild(all);
+    DATA.groups.forEach(function(g){
+      var n=DATA.items.filter(function(i){return i.group===g.id;}).length;
+      if(!n) return;
+      var b=el('button','chip'); b.type='button';
+      b.style.setProperty('--c','var(--g-'+g.id+')');
+      var d=el('span','dot'); b.appendChild(d);
+      b.appendChild(document.createTextNode(g.ar+' '));
+      var s=el('span','n',String(n)); b.appendChild(s);
+      b.setAttribute('aria-pressed', state.group===g.id?'true':'false');
+      b.onclick=function(){ state.group = state.group===g.id?'':g.id; renderChips(); renderAll(); };
+      c.appendChild(b);
+    });
+  }
+
+  function renderMap(){
+    var box=$('#branches'); box.textContent='';
+    var items=filtered();
+    DATA.groups.forEach(function(g){
+      var list=items.filter(function(i){return i.group===g.id;});
+      var total=DATA.items.filter(function(i){return i.group===g.id;}).length;
+      if(!total) return;
+      if(state.group && state.group!==g.id) return;
+      if(!list.length) return;
+      var open = state.open[g.id] !== undefined ? state.open[g.id] : (state.q || state.status ? true : false);
+      var b=el('div','branch'); b.style.setProperty('--c','var(--g-'+g.id+')');
+      b.dataset.open = open?'true':'false';
+      var head=el('button','branch-head'); head.type='button'; head.setAttribute('aria-expanded',open?'true':'false');
+      head.appendChild(el('span','branch-ico',g.icon));
+      var nm=el('span'); nm.appendChild(el('span','branch-name',g.ar)); nm.appendChild(el('span','branch-en',g.en));
+      head.appendChild(nm);
+      head.appendChild(el('span','branch-count', String(list.length) + (list.length!==total? ' / '+total : '')));
+      head.appendChild(el('span','chev','▾'));
+      var body=el('div','branch-body'); if(!open) body.hidden=true;
+      body.appendChild(el('p','branch-desc',g.desc));
+      var leaves=el('div','leaves');
+      list.forEach(function(it){
+        var a=el('a','leaf'); a.href=it.url; a.target='_blank'; a.rel='noopener';
+        var top=el('div','leaf-top');
+        var st=el('span','st st-'+it.status); st.title=(STATUS[it.status]||['',''])[0]; top.appendChild(st);
+        top.appendChild(el('span','leaf-name',it.ar));
+        a.appendChild(top);
+        if(it.desc) a.appendChild(el('div','leaf-desc',it.desc));
+        a.appendChild(el('div','leaf-host',host(it.url)));
+        leaves.appendChild(a);
+      });
+      body.appendChild(leaves);
+      head.onclick=function(){
+        var isOpen = b.dataset.open==='true';
+        b.dataset.open = isOpen?'false':'true';
+        head.setAttribute('aria-expanded', isOpen?'false':'true');
+        body.hidden = isOpen;
+        state.open[g.id]=!isOpen;
+        syncExpandBtn();
+      };
+      b.appendChild(head); b.appendChild(body); box.appendChild(b);
+    });
+    if(!box.children.length) box.appendChild(el('div','empty','مفيش نتائج مطابقة.'));
+    $('#count').textContent = items.length + ' من ' + DATA.total + ' رابط';
+    syncExpandBtn();
+  }
+
+  function syncExpandBtn(){
+    var anyOpen = $$('.branch').some(function(b){ return b.dataset.open==='true'; });
+    $('#expandBtn').textContent = anyOpen ? 'طي الكل' : 'توسيع الكل';
+  }
+
+  function renderTable(){
+    var items=filtered().slice();
+    var s=state.sort, d=state.dir;
+    items.sort(function(a,b){
+      var x,y;
+      if(s==='group'){ x=groupById(a.group).ar; y=groupById(b.group).ar; }
+      else if(s==='status'){ x=a.status; y=b.status; }
+      else { x=(a[s]||'').toString(); y=(b[s]||'').toString(); }
+      return x.localeCompare(y,'ar')*d;
+    });
+    var tb=$('#tbody'); tb.textContent='';
+    items.forEach(function(it){
+      var tr=el('tr');
+      var td1=el('td','name-cell');
+      var a=el('a'); a.href=it.url; a.target='_blank'; a.rel='noopener';
+      var st=el('span','st st-'+it.status); a.appendChild(st); a.appendChild(document.createTextNode(it.ar));
+      td1.appendChild(a); td1.appendChild(el('span','en-name',it.en));
+      var g=groupById(it.group);
+      var td2=el('td'); var gb=el('span','g-badge', g.icon+' '+g.ar); gb.style.setProperty('--c','var(--g-'+it.group+')'); td2.appendChild(gb);
+      var td3=el('td','desc-cell', it.desc||'—');
+      var td4=el('td'); var sb=el('span','status'); sb.appendChild(el('span','st st-'+it.status)); sb.appendChild(document.createTextNode((STATUS[it.status]||['—'])[0])); td4.appendChild(sb);
+      var td5=el('td','date', it.updated||'—');
+      var td6=el('td'); var p=el('span','path', host(it.url)); td6.appendChild(p);
+      var td7=el('td'); var acts=el('div','row-actions');
+      var open=el('a','mini','↗'); open.href=it.url; open.target='_blank'; open.rel='noopener'; open.title='افتح'; open.setAttribute('aria-label','افتح '+it.ar);
+      var copy=el('button','mini','⧉'); copy.type='button'; copy.title='انسخ الرابط'; copy.setAttribute('aria-label','انسخ رابط '+it.ar);
+      copy.onclick=function(){ navigator.clipboard.writeText(it.url).then(function(){ toast('تم نسخ الرابط'); },function(){ toast('تعذّر النسخ'); }); };
+      acts.appendChild(open); acts.appendChild(copy);
+      if(it.repo){ var r=el('a','mini','⌂'); r.href=it.repo; r.target='_blank'; r.rel='noopener'; r.title='الريبو'; r.setAttribute('aria-label','ريبو '+it.ar); acts.appendChild(r); }
+      td7.appendChild(acts);
+      [td1,td2,td3,td4,td5,td6,td7].forEach(function(td){ tr.appendChild(td); });
+      tb.appendChild(tr);
+    });
+    $('#tblEmpty').hidden = items.length>0;
+    $('#tableCount').textContent = items.length + ' صف';
+    $$('#tbl thead th[data-sort]').forEach(function(th){
+      if(th.dataset.sort===s) th.setAttribute('aria-sort', d===1?'ascending':'descending');
+      else th.removeAttribute('aria-sort');
+    });
+  }
+
+  function renderRejected(){
+    var tb=$('#rejBody'); tb.textContent='';
+    DATA.rejected.forEach(function(r){
+      var tr=el('tr');
+      tr.appendChild(el('td','name-cell', r.name_ar||'—'));
+      var td2=el('td'); var p=el('span','path', r.url); td2.appendChild(p); tr.appendChild(td2);
+      var td3=el('td'); td3.appendChild(el('span','code', String(r.http))); tr.appendChild(td3);
+      tr.appendChild(el('td','desc-cell', r.reason||''));
+      var td5=el('td');
+      if(r.repo){ var a=el('a','mini','⌂'); a.href=r.repo; a.target='_blank'; a.rel='noopener'; a.title='الريبو'; td5.appendChild(a); }
+      tr.appendChild(td5);
+      tb.appendChild(tr);
+    });
+  }
+
+  function renderAll(){ renderMap(); renderTable(); }
+
+  function setTab(name){
+    state.tab=name;
+    $$('.tab').forEach(function(t){ t.setAttribute('aria-selected', t.dataset.tab===name?'true':'false'); });
+    ['map','table','rej'].forEach(function(k){ $('#panel-'+k).hidden = k!==name; });
+    $('#toolbar').style.display = name==='rej' ? 'none' : '';
+    $('#chips').style.display = name==='rej' ? 'none' : '';
+  }
+
+  function initTheme(){
+    var saved=null; try{ saved=localStorage.getItem('ghmap-theme'); }catch(e){}
+    var dark = saved ? saved==='dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', dark?'dark':'light');
+    $('#themeBtn').textContent = dark?'☀️':'🌙';
+  }
+
+  function boot(){
+    initTheme();
+    fetch('data.json', {cache:'no-cache'}).then(function(r){ return r.json(); }).then(function(d){
+      DATA=d; renderStats(); renderChips(); renderAll(); renderRejected();
+    }).catch(function(){
+      document.querySelector('main').innerHTML='<div class="empty">تعذّر تحميل ملف البيانات (data.json).</div>';
+    });
+
+    $$('.tab').forEach(function(t){ t.onclick=function(){ setTab(t.dataset.tab); }; });
+    $('#themeBtn').onclick=function(){
+      var dark = document.documentElement.getAttribute('data-theme')==='dark';
+      document.documentElement.setAttribute('data-theme', dark?'light':'dark');
+      $('#themeBtn').textContent = dark?'🌙':'☀️';
+      try{ localStorage.setItem('ghmap-theme', dark?'light':'dark'); }catch(e){}
+    };
+    var q=$('#q'), tmr;
+    q.oninput=function(){ clearTimeout(tmr); tmr=setTimeout(function(){ state.q=q.value; renderAll(); },120); };
+    $('#statusFilter').onchange=function(e){ state.status=e.target.value; renderAll(); };
+    $('#expandBtn').onclick=function(){
+      var anyOpen = $$('.branch').some(function(b){ return b.dataset.open==='true'; });
+      state.open={};
+      DATA.groups.forEach(function(g){ state.open[g.id]=!anyOpen; });
+      renderMap();
+    };
+    $$('#tbl thead th[data-sort]').forEach(function(th){
+      th.querySelector('button').onclick=function(){
+        var k=th.dataset.sort;
+        if(state.sort===k) state.dir=-state.dir; else { state.sort=k; state.dir=1; }
+        renderTable();
+      };
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='/' && document.activeElement!==q){ e.preventDefault(); q.focus(); }
+      if(e.key==='Escape' && document.activeElement===q){ q.value=''; state.q=''; renderAll(); q.blur(); }
+    });
+  }
+  boot();
+})();
+</script>
+</body>
+</html>
