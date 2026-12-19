@@ -77,8 +77,9 @@
     color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:1px 6px; background:var(--surface-2)}
   .select{padding:9px 12px; border-radius:999px; border:1px solid var(--line-strong); background:var(--surface);
     color:var(--text); font-size:.85rem; cursor:pointer}
-  .chips{display:flex; gap:7px; overflow-x:auto; padding:0 0 12px; scrollbar-width:none}
+  .chips{display:flex; flex-wrap:wrap; gap:7px; padding:0 0 12px; scrollbar-width:none}
   .chips::-webkit-scrollbar{display:none}
+  @media (max-width:860px){ .chips{flex-wrap:nowrap; overflow-x:auto} }
   .chip{flex:none; display:inline-flex; align-items:center; gap:6px; padding:6px 11px; border-radius:999px;
     border:1px solid var(--line-strong); background:var(--surface); cursor:pointer; font-size:.8rem; font-weight:600; color:var(--muted)}
   .chip:hover{border-color:var(--accent); color:var(--text)}
@@ -101,10 +102,10 @@
   .branch{position:relative; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
     box-shadow:var(--shadow); overflow:hidden; border-inline-start:4px solid var(--c)}
   .branch::before{content:""; position:absolute; inset-inline-start:-20px; top:26px; width:20px; height:2px; background:var(--line-strong)}
-  .branch-head{width:100%; display:flex; align-items:center; gap:11px; padding:13px 15px; background:none; border:0;
+  .branch-head{width:100%; display:flex; align-items:center; gap:11px; padding:10px 14px; background:none; border:0;
     cursor:pointer; text-align:start}
   .branch-head:hover{background:var(--surface-2)}
-  .branch-ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,transparent); font-size:1rem; flex:none}
+  .branch-ico{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,transparent); font-size:1rem; flex:none}
   .branch-name{font-weight:700; font-size:.98rem}
   .branch-en{font-size:.72rem; color:var(--muted); font-weight:500; display:block}
   .branch-count{margin-inline-start:auto; font-variant-numeric:tabular-nums; font-size:.8rem; color:var(--muted);
@@ -269,7 +270,7 @@
             <th scope="col" data-sort="group"><button type="button">المجموعة <span class="arrow"></span></button></th>
             <th scope="col" data-sort="desc"><button type="button">الوصف <span class="arrow"></span></button></th>
             <th scope="col" data-sort="status"><button type="button">الحالة <span class="arrow"></span></button></th>
-            <th scope="col" data-sort="updated"><button type="button">آخر تحديث <span class="arrow"></span></button></th>
+            <th scope="col" data-sort="updated"><button type="button">آخر تحديث الريبو <span class="arrow"></span></button></th>
             <th scope="col" data-sort="url"><button type="button">الرابط <span class="arrow"></span></button></th>
             <th scope="col"><span>إجراءات</span></th>
           </tr>
