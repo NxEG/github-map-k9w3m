@@ -75,9 +75,9 @@
   "portfolio": 5,
   "inprogress": 7,
   "archive": 34,
-  "new": 2
+  "new": 0
  },
- "total": 177,
+ "total": 175,
  "rejected_count": 14,
  "items": [
   {
@@ -3038,36 +3038,6 @@
    "title": "As A Fraction — decimal to fraction converter with the working shown",
    "bytes": 12125,
    "checked_at": "2026-12-19T10:34:43.386Z"
-  },
-  {
-   "id": "nxeg-github-map-k9w3m",
-   "ar": "github-map-k9w3m",
-   "en": "github-map-k9w3m",
-   "group": "new",
-   "desc": "GitHub links map — mind map + table for every page and project",
-   "status": "live",
-   "http": 200,
-   "url": "https://nxeg.github.io/github-map-k9w3m/",
-   "repo": "https://github.com/NxEG/github-map-k9w3m",
-   "owner": "NxEG",
-   "updated": "2026-12-19",
-   "checked_at": "2026-12-19T10:34:43.386Z",
-   "discovered": true
-  },
-  {
-   "id": "offer24-offers",
-   "ar": "offers",
-   "en": "offers",
-   "group": "new",
-   "desc": "ريبو جديد — محتاج تصنيف ووصف عربي.",
-   "status": "live",
-   "http": 200,
-   "url": "https://offer24.github.io/offers/",
-   "repo": "https://github.com/Offer24/offers",
-   "owner": "Offer24",
-   "updated": "2026-05-15",
-   "checked_at": "2026-12-19T10:34:43.386Z",
-   "discovered": true
   }
  ],
  "rejected": [
