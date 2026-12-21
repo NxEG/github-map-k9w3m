@@ -1,0 +1,21 @@
+{
+ "generated_at": "2026-12-21T10:41:49.631Z",
+ "total": 1,
+ "items": [
+  {
+   "id": "nxeg-landing-pages",
+   "ar": "landing-pages",
+   "en": "landing-pages",
+   "group": "new",
+   "desc": "صفحات هبوط احترافية للمنتجات والخدمات — عربي/إنجليزي",
+   "status": "live",
+   "http": 200,
+   "url": "https://nxeg.github.io/landing-pages/",
+   "repo": "https://github.com/NxEG/landing-pages",
+   "owner": "NxEG",
+   "updated": "2026-12-20",
+   "checked_at": "2026-12-21T10:41:49.631Z",
+   "discovered": true
+  }
+ ]
+}
