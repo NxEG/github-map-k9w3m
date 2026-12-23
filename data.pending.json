@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23T12:13:26.369Z",
+ "generated_at": "2026-12-23T12:14:19.351Z",
  "note": "تقرير مراجعة: الصفحات دي اتضافت لـ data.json في مجموعة «new». صنّفها من scripts/classify.json.",
  "total": 0,
  "items": [],
  "missing_from_map": [],
  "api_errors": [],
  "completeness": {
-  "checked_at": "2026-12-23T12:13:26.369Z",
+  "checked_at": "2026-12-23T12:14:19.351Z",
   "owners": [
    "NxEG",
    "barqstudio-labs",
