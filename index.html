@@ -127,6 +127,18 @@
   .st-live{background:var(--ok)} .st-protected{background:var(--info)} .st-archive{background:var(--g-archive)}
   .st-redirect{background:var(--warn)} .st-placeholder{background:var(--bad)}
   .st-broken{background:var(--bad); box-shadow:0 0 0 3px color-mix(in srgb,var(--bad) 25%,transparent)}
+  .st-new{background:var(--g-new); box-shadow:0 0 0 3px color-mix(in srgb,var(--g-new) 22%,transparent)}
+
+  /* تنبيه الاكتمال: صفحات حيّة لسه مش مصنّفة */
+  .gap-alert{background:color-mix(in srgb,var(--warn) 7%,var(--surface));
+    border:1px solid color-mix(in srgb,var(--warn) 32%,var(--line)); border-inline-start:4px solid var(--warn);
+    border-radius:var(--radius); padding:13px 16px; margin:14px 0 0; font-size:.84rem}
+  .gap-alert b{display:block; font-size:.92rem; margin-bottom:2px}
+  .gap-alert .sub{color:var(--muted); font-size:.78rem}
+  .gap-list{margin:8px 0 0; padding-inline-start:18px; display:grid; gap:4px}
+  .gap-list li{color:var(--muted)}
+  .gap-list a{color:var(--info); direction:ltr; display:inline-block; word-break:break-all}
+  .gap-list .g-desc{font-size:.8rem}
 
   /* table */
   .table-tools{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:12px; font-size:.8rem; color:var(--muted)}
@@ -249,6 +261,12 @@
 </header>
 
 <main class="wrap">
+  <div class="gap-alert" id="gapAlert" hidden>
+    <b id="gapTitle"></b>
+    <span class="sub" id="gapSub"></span>
+    <ul class="gap-list" id="gapList"></ul>
+  </div>
+
   <section class="panel" id="panel-map" role="tabpanel" aria-labelledby="tab-map">
     <div class="mm">
       <div class="mm-root">
@@ -264,6 +282,7 @@
       <span><i class="st st-archive"></i> أرشيف</span>
       <span><i class="st st-redirect"></i> صفحة تحويل</span>
       <span><i class="st st-placeholder"></i> محتوى مؤقت</span>
+      <span><i class="st st-new"></i> جديد — محتاج تصنيف</span>
       <span style="margin-inline-start:auto">اضغط على أي مجموعة عشان تفتح روابطها</span>
     </div>
   </section>
@@ -322,7 +341,7 @@
 <script>
 (function(){
   'use strict';
-  var DATA = null, state = { tab:'map', q:'', group:'', status:'', sort:'ar', dir:1, open:{} };
+  var DATA = null, gapCount = 0, state = { tab:'map', q:'', group:'', status:'', sort:'ar', dir:1, open:{} };
 
   var $ = function(s,r){ return (r||document).querySelector(s); };
   var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
@@ -334,7 +353,7 @@
     redirect:['صفحة تحويل','st-redirect'],
     archive:['أرشيف','st-archive'],
     broken:['متوقف','st-broken'],
-    new:['جديد — محتاج تصنيف','st-live']
+    new:['جديد — محتاج تصنيف','st-new']
   };
 
   function el(tag, cls, txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
@@ -361,10 +380,12 @@
     var live=DATA.items.filter(function(i){return i.status==='live';}).length;
     var prot=DATA.items.filter(function(i){return i.status==='protected';}).length;
     var arch=DATA.items.filter(function(i){return i.status==='archive';}).length;
-    [['إجمالي الروابط',DATA.total],['شغّال',live],['محمي',prot],['أرشيف',arch],['مرفوض',DATA.rejected_count],['المجموعات',DATA.groups.length]]
-      .forEach(function(p){ var d=el('span'); d.appendChild(document.createTextNode(p[0]+' ')); var b=el('b',null,String(p[1])); d.appendChild(b); s.appendChild(d); });
+    var unc=DATA.items.filter(function(i){return i.group==='new';}).length;
+    var pairs=[['إجمالي الروابط',DATA.total],['شغّال',live],['محمي',prot],['أرشيف',arch],['مرفوض',DATA.rejected_count],['المجموعات',DATA.groups.length]];
+    if(unc) pairs.push(['غير مصنّف',unc]);
+    pairs.forEach(function(p){ var d=el('span'); d.appendChild(document.createTextNode(p[0]+' ')); var b=el('b',null,String(p[1])); d.appendChild(b); s.appendChild(d); });
+    if(DATA.completeness) $('#mmGroups').textContent = DATA.groups.length + ' مجموعات · فحص الاكتمال: ' + DATA.completeness.live_pages + ' صفحة حيّة';
     $('#mmTotal').textContent = DATA.total;
-    $('#mmGroups').textContent = DATA.groups.length + ' مجموعات';
     $('#pillTable').textContent = DATA.total;
     $('#pillRej').textContent = DATA.rejected_count;
     $('#footChecked').textContent = 'آخر فحص للروابط: ' + (DATA.checked_at||'').slice(0,10) + ' · تم توليد البيانات: ' + (DATA.generated_at||'').slice(0,10);
@@ -498,7 +519,29 @@
     });
   }
 
-  function renderAll(){ renderMap(); renderTable(); }
+  // تنبيه الاكتمال: أي صفحة حيّة على الحساب لسه في مجموعة «جديد» بتظهر فوق فورًا
+  function renderGap(){
+    var list = DATA.items.filter(function(i){ return i.group==='new'; });
+    gapCount = list.length;
+    var box=$('#gapAlert'), ul=$('#gapList');
+    ul.textContent='';
+    if(!gapCount){ box.hidden=true; return; }
+    $('#gapTitle').textContent = gapCount===1
+      ? 'صفحة حيّة على الحساب لسه محتاجة تصنيف'
+      : gapCount + ' صفحات حيّة على الحساب لسه محتاجة تصنيف';
+    var when = (DATA.completeness && DATA.completeness.checked_at || DATA.checked_at || '').slice(0,10);
+    $('#gapSub').textContent = 'موجودة في مجموعة «جديد — محتاج تصنيف» تحت. آخر فحص اكتمال: ' + when;
+    list.forEach(function(it){
+      var li=el('li');
+      var a=el('a',null,it.ar||it.url); a.href=it.url; a.target='_blank'; a.rel='noopener';
+      li.appendChild(a);
+      if(it.desc) li.appendChild(el('span','g-desc',' — '+it.desc));
+      ul.appendChild(li);
+    });
+    box.hidden = state.tab==='rej';
+  }
+
+  function renderAll(){ renderMap(); renderTable(); renderGap(); }
 
   function setTab(name){
     state.tab=name;
@@ -506,6 +549,7 @@
     ['map','table','rej'].forEach(function(k){ $('#panel-'+k).hidden = k!==name; });
     $('#toolbar').style.display = name==='rej' ? 'none' : '';
     $('#chips').style.display = name==='rej' ? 'none' : '';
+    $('#gapAlert').hidden = name==='rej' || !gapCount;
   }
 
   function initTheme(){
@@ -518,7 +562,7 @@
   function boot(){
     initTheme();
     fetch('data.json', {cache:'no-cache'}).then(function(r){ return r.json(); }).then(function(d){
-      DATA=d; renderStats(); renderChips(); renderAll(); renderRejected();
+      DATA=d; renderStats(); renderChips(); renderAll(); renderRejected(); renderGap();
     }).catch(function(){
       document.querySelector('main').innerHTML='<div class="empty">تعذّر تحميل ملف البيانات (data.json).</div>';
     });

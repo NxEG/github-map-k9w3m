@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '17 3 * * *'   # كل يوم ٣:١٧ صباحًا UTC
   workflow_dispatch:
+    inputs:
+      simulate_missing:
+        description: 'اختبار بوابة الاكتمال: رابط صفحة حيّة مفترضة مش على الخريطة (التشغيل ده مبيكتبش أي ملف)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -16,10 +21,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: فحص كل الروابط + اكتشاف أي ريبو جديد
+
+      - name: فحص كل الروابط + اكتشاف الصفحات الجديدة + فحص الاكتمال
+        id: verify
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/verify.mjs
+          SIMULATE_MISSING: ${{ inputs.simulate_missing }}
+        run: |
+          set +e
+          if [ -n "$SIMULATE_MISSING" ]; then
+            node scripts/verify.mjs --simulate-missing="$SIMULATE_MISSING" 2>&1 | tee verify.log
+          else
+            node scripts/verify.mjs 2>&1 | tee verify.log
+          fi
+          code=${PIPESTATUS[0]}
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          exit 0
+
       - name: حفظ التغييرات
         run: |
           git config user.name  "link-checker[bot]"
@@ -32,3 +50,26 @@ jobs:
             git commit -m "chore: فحص الروابط وقائمة المراجعة $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      # البوابة: الخريطة مبتقولش إنها كاملة غير لما كل صفحة Pages حيّة تكون عليها.
+      # الفشل هنا مش عطل في السكربت — ده معناه إن فيه صفحة حيّة مش على الخريطة.
+      - name: بوابة الاكتمال
+        run: |
+          code="${{ steps.verify.outputs.code }}"
+          case "$code" in
+            0)
+              echo "الاكتمال تمام: كل صفحة Pages حيّة على الحسابات موجودة على الخريطة."
+              ;;
+            2)
+              echo "::error::فيه صفحات Pages حيّة على الحسابات مش على الخريطة — شوف data.pending.json (missing_from_map) والتقرير فوق."
+              exit 1
+              ;;
+            3)
+              echo "::error::الاكتشاف مشتغلش (GitHub API) — مش ممكن نشهد إن الخريطة كاملة."
+              exit 1
+              ;;
+            *)
+              echo "::error::الفحص نفسه وقع (كود $code) — شوف اللوج فوق."
+              exit 1
+              ;;
+          esac

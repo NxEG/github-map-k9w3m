@@ -1,0 +1,97 @@
+{
+ "note": "تصنيف الصفحات: أي صفحة Pages جديدة بتتضاف تلقائيًا لمجموعة «new»، وأي سطر هنا بيديها مجموعتها واسمها ووصفها من أول تشغيل. المفتاح = الرابط بالحروف الصغيرة بالظبط زي ما هو في data.json.",
+ "groups": ["sites", "apps", "indexes", "reports", "reference", "portfolio", "inprogress", "archive", "new"],
+ "items": {
+  "https://nxeg.github.io/sijil/": {
+   "id": "nxeg-sijil",
+   "ar": "سِجل",
+   "en": "Sijil",
+   "group": "apps",
+   "desc": "سجل ضغط ونبض على جهازك، بدون إنترنت.",
+   "lang": "ar"
+  },
+  "https://nxeg.github.io/riy/": {
+   "id": "nxeg-riy",
+   "ar": "رِيّ",
+   "en": "Riy",
+   "group": "apps",
+   "desc": "تتبّع شرب الماء اليومي على جهازك.",
+   "lang": "ar"
+  },
+  "https://nxeg.github.io/taebia/": {
+   "id": "nxeg-taebia",
+   "ar": "تَعبِئة",
+   "en": "Taebia",
+   "group": "apps",
+   "desc": "سجل وقود واستهلاك العربية.",
+   "lang": "ar"
+  },
+  "https://nxeg.github.io/jalsa/": {
+   "id": "nxeg-jalsa",
+   "ar": "جَلسة",
+   "en": "Jalsa",
+   "group": "apps",
+   "desc": "مؤقّت تركيز بجلسات، على جهازك.",
+   "lang": "ar"
+  },
+  "https://nxeg.github.io/miftah/": {
+   "id": "nxeg-miftah",
+   "ar": "مِفتاح",
+   "en": "Miftah",
+   "group": "apps",
+   "desc": "مولّد كلمات مرور يعمل على الجهاز، بلا إنترنت.",
+   "lang": "ar"
+  },
+  "https://nxeg.github.io/moadalat/": {
+   "id": "nxeg-moadalat",
+   "ar": "مُعادَلات",
+   "en": "Moadalat",
+   "group": "apps",
+   "desc": "أوراق مسائل حساب جاهزة للطباعة.",
+   "lang": "ar"
+  },
+  "https://nxeg.github.io/landing-pages/": {
+   "id": "nxeg-landing-pages",
+   "ar": "صفحات البيع — سيو كرافت",
+   "en": "Landing pages",
+   "group": "sites",
+   "desc": "صفحات هبوط لمنتجات وخدمات سيو كرافت، عربي وإنجليزي.",
+   "lang": "ar"
+  },
+  "https://nxeg.github.io/nxeg-publish-test/": {
+   "id": "nxeg-publish-test",
+   "ar": "صفحة اختبار النشر",
+   "en": "Publish test",
+   "group": "inprogress",
+   "desc": "صفحة اختبار داخلية لسكربت النشر — مش منتج.",
+   "lang": "ar"
+  },
+  "https://barqstudio-labs.github.io/masar-hub/": {
+   "id": "barqstudio-labs-masar-hub",
+   "ar": "مسار — مركز المهام",
+   "en": "Masar hub",
+   "group": "indexes",
+   "status": "protected",
+   "desc": "نظام متابعة المهام: صفحة لكل مهمة، محمية بكلمة سر ومشفّرة.",
+   "lang": "ar"
+  },
+  "https://barqstudio-labs.github.io/masar-tasks/": {
+   "id": "barqstudio-labs-masar-tasks",
+   "ar": "مسار — لوحة المهام",
+   "en": "Masar tasks",
+   "group": "indexes",
+   "status": "protected",
+   "desc": "لوحة المهام بفلاتر وبحث وتسليمات وقرارات — محمية بكلمة سر.",
+   "lang": "ar"
+  },
+  "https://barqstudio-labs.github.io/masar-tasks-h8w2v/": {
+   "id": "barqstudio-labs-masar-tasks-h8w2v",
+   "ar": "مسار — لوحة المهام (نسخة قيد الإنشاء)",
+   "en": "Masar tasks (WIP)",
+   "group": "indexes",
+   "status": "protected",
+   "desc": "نسخة تحت الإنشاء من لوحة المهام — محمية بكلمة سر.",
+   "lang": "ar"
+  }
+ }
+}
