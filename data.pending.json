@@ -1,22 +1,47 @@
 {
- "generated_at": "2026-12-23T12:14:19.351Z",
+ "generated_at": "2026-12-24T10:28:20.738Z",
  "note": "تقرير مراجعة: الصفحات دي اتضافت لـ data.json في مجموعة «new». صنّفها من scripts/classify.json.",
- "total": 0,
- "items": [],
+ "total": 3,
+ "items": [
+  {
+   "url": "https://nxeg.github.io/munaqqi/",
+   "repo": "https://github.com/NxEG/munaqqi",
+   "owner": "NxEG",
+   "group": "new",
+   "desc": "أداة عربية لتنظيف وتنسيق النصوص، بدون إنترنت",
+   "checked_at": "2026-12-24T10:28:20.738Z"
+  },
+  {
+   "url": "https://nxeg.github.io/bitaqa/",
+   "repo": "https://github.com/NxEG/bitaqa",
+   "owner": "NxEG",
+   "group": "new",
+   "desc": "بِطاقة — بطاقات مراجعة متباعدة",
+   "checked_at": "2026-12-24T10:28:20.738Z"
+  },
+  {
+   "url": "https://nxeg.github.io/mutajaddid/",
+   "repo": "https://github.com/NxEG/mutajaddid",
+   "owner": "NxEG",
+   "group": "new",
+   "desc": "مُتجدِّد — متتبّع اشتراكات وتجديدات",
+   "checked_at": "2026-12-24T10:28:20.738Z"
+  }
+ ],
  "missing_from_map": [],
  "api_errors": [],
  "completeness": {
-  "checked_at": "2026-12-23T12:14:19.351Z",
+  "checked_at": "2026-12-24T10:28:20.738Z",
   "owners": [
    "NxEG",
    "barqstudio-labs",
    "ahmedashour3039",
    "Offer24"
   ],
-  "live_pages": 77,
-  "in_map": 77,
+  "live_pages": 80,
+  "in_map": 80,
   "missing_from_map": 0,
-  "unclassified": 0,
+  "unclassified": 3,
   "api_errors": 0
  }
 }
