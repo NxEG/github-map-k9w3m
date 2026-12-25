@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T10:28:20.738Z",
+ "generated_at": "2026-12-25T10:40:11.574Z",
  "note": "تقرير مراجعة: الصفحات دي اتضافت لـ data.json في مجموعة «new». صنّفها من scripts/classify.json.",
- "total": 3,
+ "total": 6,
  "items": [
   {
    "url": "https://nxeg.github.io/munaqqi/",
@@ -9,7 +9,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "أداة عربية لتنظيف وتنسيق النصوص، بدون إنترنت",
-   "checked_at": "2026-12-24T10:28:20.738Z"
+   "checked_at": "2026-12-25T10:40:11.574Z"
   },
   {
    "url": "https://nxeg.github.io/bitaqa/",
@@ -17,7 +17,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "بِطاقة — بطاقات مراجعة متباعدة",
-   "checked_at": "2026-12-24T10:28:20.738Z"
+   "checked_at": "2026-12-25T10:40:11.574Z"
   },
   {
    "url": "https://nxeg.github.io/mutajaddid/",
@@ -25,23 +25,47 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "مُتجدِّد — متتبّع اشتراكات وتجديدات",
-   "checked_at": "2026-12-24T10:28:20.738Z"
+   "checked_at": "2026-12-25T10:40:11.574Z"
+  },
+  {
+   "url": "https://nxeg.github.io/murattib/",
+   "repo": "https://github.com/NxEG/murattib",
+   "owner": "NxEG",
+   "group": "new",
+   "desc": "مُرتِّب — رتّب شغلك على النهاردة وبكرة والأسبوع",
+   "checked_at": "2026-12-25T10:40:11.574Z"
+  },
+  {
+   "url": "https://nxeg.github.io/taqee/",
+   "repo": "https://github.com/NxEG/taqee",
+   "owner": "NxEG",
+   "group": "new",
+   "desc": "توقيع — وقّع بإصبعك ونزّل التوقيع صورة",
+   "checked_at": "2026-12-25T10:40:11.574Z"
+  },
+  {
+   "url": "https://nxeg.github.io/nawba/",
+   "repo": "https://github.com/NxEG/nawba",
+   "owner": "NxEG",
+   "group": "new",
+   "desc": "نَوبَة — جدول مناوبات عادل في ثانية",
+   "checked_at": "2026-12-25T10:40:11.574Z"
   }
  ],
  "missing_from_map": [],
  "api_errors": [],
  "completeness": {
-  "checked_at": "2026-12-24T10:28:20.738Z",
+  "checked_at": "2026-12-25T10:40:11.574Z",
   "owners": [
    "NxEG",
    "barqstudio-labs",
    "ahmedashour3039",
    "Offer24"
   ],
-  "live_pages": 80,
-  "in_map": 80,
+  "live_pages": 83,
+  "in_map": 83,
   "missing_from_map": 0,
-  "unclassified": 3,
+  "unclassified": 6,
   "api_errors": 0
  }
 }
