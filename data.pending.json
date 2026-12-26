@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:40:11.574Z",
+ "generated_at": "2026-12-26T10:07:05.251Z",
  "note": "تقرير مراجعة: الصفحات دي اتضافت لـ data.json في مجموعة «new». صنّفها من scripts/classify.json.",
  "total": 6,
  "items": [
@@ -9,7 +9,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "أداة عربية لتنظيف وتنسيق النصوص، بدون إنترنت",
-   "checked_at": "2026-12-25T10:40:11.574Z"
+   "checked_at": "2026-12-26T10:07:05.251Z"
   },
   {
    "url": "https://nxeg.github.io/bitaqa/",
@@ -17,7 +17,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "بِطاقة — بطاقات مراجعة متباعدة",
-   "checked_at": "2026-12-25T10:40:11.574Z"
+   "checked_at": "2026-12-26T10:07:05.251Z"
   },
   {
    "url": "https://nxeg.github.io/mutajaddid/",
@@ -25,7 +25,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "مُتجدِّد — متتبّع اشتراكات وتجديدات",
-   "checked_at": "2026-12-25T10:40:11.574Z"
+   "checked_at": "2026-12-26T10:07:05.251Z"
   },
   {
    "url": "https://nxeg.github.io/murattib/",
@@ -33,7 +33,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "مُرتِّب — رتّب شغلك على النهاردة وبكرة والأسبوع",
-   "checked_at": "2026-12-25T10:40:11.574Z"
+   "checked_at": "2026-12-26T10:07:05.251Z"
   },
   {
    "url": "https://nxeg.github.io/taqee/",
@@ -41,7 +41,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "توقيع — وقّع بإصبعك ونزّل التوقيع صورة",
-   "checked_at": "2026-12-25T10:40:11.574Z"
+   "checked_at": "2026-12-26T10:07:05.251Z"
   },
   {
    "url": "https://nxeg.github.io/nawba/",
@@ -49,13 +49,13 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "نَوبَة — جدول مناوبات عادل في ثانية",
-   "checked_at": "2026-12-25T10:40:11.574Z"
+   "checked_at": "2026-12-26T10:07:05.251Z"
   }
  ],
  "missing_from_map": [],
  "api_errors": [],
  "completeness": {
-  "checked_at": "2026-12-25T10:40:11.574Z",
+  "checked_at": "2026-12-26T10:07:05.251Z",
   "owners": [
    "NxEG",
    "barqstudio-labs",
