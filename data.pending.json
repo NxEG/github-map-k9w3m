@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:03:25.663Z",
+ "generated_at": "2027-01-01T11:11:51.953Z",
  "note": "تقرير مراجعة: الصفحات دي اتضافت لـ data.json في مجموعة «new». صنّفها من scripts/classify.json.",
  "total": 22,
  "items": [
@@ -9,7 +9,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "أداة عربية لتنظيف وتنسيق النصوص، بدون إنترنت",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/bitaqa/",
@@ -17,7 +17,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "بِطاقة — بطاقات مراجعة متباعدة",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/mutajaddid/",
@@ -25,7 +25,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "مُتجدِّد — متتبّع اشتراكات وتجديدات",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/murattib/",
@@ -33,7 +33,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "مُرتِّب — رتّب شغلك على النهاردة وبكرة والأسبوع",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/taqee/",
@@ -41,7 +41,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "توقيع — وقّع بإصبعك ونزّل التوقيع صورة",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/nawba/",
@@ -49,7 +49,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "نَوبَة — جدول مناوبات عادل في ثانية",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/sowar-pdf/",
@@ -57,7 +57,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "صور إلى PDF — حوّل صورك لملف PDF واحد على جهازك، بدون رفع",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/crossword/",
@@ -65,7 +65,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "كلمات متقاطعة عربية — لغز جديد كل مرة، أوفلاين وبدون حساب (Arabic crossword PWA)",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/barcode-labels/",
@@ -73,7 +73,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "مولّد ملصقات باركود وأسعار عربى، أوفلاين وبدون حساب — Arabic barcode label maker (offline PWA)",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/fatoora/",
@@ -81,7 +81,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "مولّد فواتير عربية بضريبة وإجمالى تلقائى، أوفلاين وبدون حساب — Arabic invoice generator (offline PWA)",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/shahada/",
@@ -89,7 +89,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "شهادة — مولّد شهادات تقدير عربية",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/biksel/",
@@ -97,7 +97,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "بكسل — محرر بكسل آرت عربي يعمل بدون إنترنت",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/midad/",
@@ -105,7 +105,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "محرر ماركداون عربي يعمل بدون إنترنت",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/yawmiya/",
@@ -113,7 +113,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "دفتر يومية وسلف للورش الصغيرة — عربى، بدون إنترنت",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/arid/",
@@ -121,7 +121,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "عارض — افتح ملفات xlsx وcsv على الموبايل بدون رفع",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/portfolio/",
@@ -129,7 +129,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "Ahmed Ashour — portfolio (Arabic/English)",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/dihan/",
@@ -137,7 +137,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "دهان وبلاط — حاسبة كمية الدهان والبلاط على جهازك بدون إنترنت",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/qr-ar/",
@@ -145,7 +145,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "مولّد أكواد QR — عربي يعمل بدون إنترنت",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/sudoku-ar/",
@@ -153,7 +153,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "سُدُوكو — لعبة سودوكو عربية تعمل بدون إنترنت",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/qatretasal-seo-plan-x7k2q/",
@@ -161,7 +161,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "خطة السيو الشهرية v2 — متجر قطرة عسل",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/thuban/",
@@ -169,7 +169,7 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "لعبة أفعى عربية باللمس والمفاتيح، بدون إنترنت — إعادة بناء كاملة من مشروع MIT",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   },
   {
    "url": "https://nxeg.github.io/mibyan/",
@@ -177,13 +177,13 @@
    "owner": "NxEG",
    "group": "new",
    "desc": "رسم بياني عربي من أرقامك — أعمدة وخط ودائري وأشرطة، وتنزيل PNG/SVG، بدون إنترنت",
-   "checked_at": "2026-12-31T11:03:25.663Z"
+   "checked_at": "2027-01-01T11:11:51.953Z"
   }
  ],
  "missing_from_map": [],
  "api_errors": [],
  "completeness": {
-  "checked_at": "2026-12-31T11:03:25.663Z",
+  "checked_at": "2027-01-01T11:11:51.953Z",
   "owners": [
    "NxEG",
    "barqstudio-labs",
